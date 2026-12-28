@@ -1,4 +1,4 @@
-const CACHE_NAME = 'final-exam-quiz-v1.3';
+const CACHE_NAME = 'final-exam-quiz-v1.4';
 const PRECACHE_ASSETS = [
   './',
   './index.html',

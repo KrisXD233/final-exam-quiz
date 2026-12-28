@@ -4,7 +4,32 @@
   const STORAGE_KEY = 'final_exam_quiz_progress_v1';
   const THEME_KEY = 'final_exam_quiz_theme_v1';
   const PREFS_KEY = 'final_exam_quiz_prefs_v1';
+  const RELEASE_KEY = 'final_exam_quiz_seen_version_v1';
   const WRONG_CLEAR_STREAK = 2; // 错题需连续答对 2 次自动移出
+
+  // 每次发新版若需弹窗提醒，升级 version 即可；静默修复则保持 version 不变
+  const APP_RELEASE = {
+    version: 'v1.4',
+    date: '2026-12-29',
+    items: [
+      {
+        title: '服务器题库更新',
+        desc: '按老师最新划定范围，项目七已替换为《DNS 域名专题》2 道押题大题，并同步更新速查表。',
+      },
+      {
+        title: '错题本优化',
+        desc: '错题本卡片右上角新增「移出错题本」按钮（带二次确认）。',
+      },
+      {
+        title: '状态重置',
+        desc: '全部题目页的题号导航栏新增「重置状态」，可一键清空当前列表正误颜色重刷（保留错题本与个人备忘）。',
+      },
+      {
+        title: '界面精简',
+        desc: '压缩电脑端左侧栏并优化手机单行顶栏与双页签目录，题号导航更易直达。',
+      },
+    ],
+  };
 
   const DATA = window.EXAM_DATA;
   if (!DATA || !Array.isArray(DATA.questions)) {
@@ -97,10 +122,16 @@
   // DOM 引用
   const els = {
     subjectTabs: document.getElementById('subjectTabs'),
+    mobileSubjectSelect: document.getElementById('mobileSubjectSelect'),
     searchInput: document.getElementById('searchInput'),
+    mobileSearchBtn: document.getElementById('mobileSearchBtn'),
+    mobileSearchBar: document.getElementById('mobileSearchBar'),
+    mobileSearchInput: document.getElementById('mobileSearchInput'),
     themeToggle: document.getElementById('themeToggle'),
     exportBtn: document.getElementById('exportBtn'),
     importBtn: document.getElementById('importBtn'),
+    mobileExportBtn: document.getElementById('mobileExportBtn'),
+    mobileImportBtn: document.getElementById('mobileImportBtn'),
     importFile: document.getElementById('importFile'),
     statsModalBtn: document.getElementById('statsModalBtn'),
     statsModal: document.getElementById('statsModal'),
@@ -118,6 +149,14 @@
     sidebarPanel: document.getElementById('sidebarPanel'),
     sidebarBackdrop: document.getElementById('sidebarBackdrop'),
     closeSidebarBtn: document.getElementById('closeSidebarBtn'),
+    sidebarTabs: document.getElementById('sidebarTabs'),
+    progressPanel: document.getElementById('progressPanel'),
+    progressToggle: document.getElementById('progressToggle'),
+    progressToggleLabel: document.getElementById('progressToggleLabel'),
+    startExamBtn: document.getElementById('startExamBtn'),
+    desktopFilterSlot: document.getElementById('desktopFilterSlot'),
+    mobileFilterSlot: document.getElementById('mobileFilterSlot'),
+    filterControls: document.getElementById('filterControls'),
     chapterSelect: document.getElementById('chapterSelect'),
     typeSelect: document.getElementById('typeSelect'),
     shuffleToggle: document.getElementById('shuffleToggle'),
@@ -125,6 +164,20 @@
     fastModeToggle: document.getElementById('fastModeToggle'),
     qGrid: document.getElementById('qGrid'),
     navSummary: document.getElementById('navSummary'),
+    resetStatusBtn: document.getElementById('resetStatusBtn'),
+    confirmModal: document.getElementById('confirmModal'),
+    confirmTitle: document.getElementById('confirmTitle'),
+    confirmMsg: document.getElementById('confirmMsg'),
+    confirmOkBtn: document.getElementById('confirmOkBtn'),
+    confirmCancelBtn: document.getElementById('confirmCancelBtn'),
+    confirmCloseBtn: document.getElementById('confirmCloseBtn'),
+    releaseModal: document.getElementById('releaseModal'),
+    releaseVersionTag: document.getElementById('releaseVersionTag'),
+    releaseDateText: document.getElementById('releaseDateText'),
+    releaseList: document.getElementById('releaseList'),
+    releaseCloseBtn: document.getElementById('releaseCloseBtn'),
+    releaseAckBtn: document.getElementById('releaseAckBtn'),
+    openReleaseBtn: document.getElementById('openReleaseBtn'),
     quizCard: document.getElementById('quizCard'),
     examBanner: document.getElementById('examBanner'),
     examProgressText: document.getElementById('examProgressText'),
@@ -278,30 +331,44 @@
   // =========================================================
   // 科目与筛选器初始化
   // =========================================================
+  function switchSubject(subId) {
+    if (subId === state.subjectId) return;
+    if (state.exam.active && !confirm('切换科目将退出当前模拟考，确认继续？')) {
+      if (els.mobileSubjectSelect) els.mobileSubjectSelect.value = state.subjectId;
+      return;
+    }
+    clearAutoNext();
+    stopExamTimer();
+    state.exam.active = false;
+    state.exam.finished = false;
+    els.examReportCard.classList.add('hidden');
+    state.subjectId = subId;
+    state.mode = 'all';
+    state.chapter = 'ALL';
+    state.typeFilter = 'ALL';
+    state.keyword = '';
+    if (els.searchInput) els.searchInput.value = '';
+    if (els.mobileSearchInput) els.mobileSearchInput.value = '';
+    populateFilters();
+    rebuildList(true);
+  }
+
   function renderSubjectTabs() {
     els.subjectTabs.innerHTML = '';
     DATA.subjects.forEach((sub) => {
       const btn = document.createElement('button');
       btn.className = 'subject-tab' + (sub.id === state.subjectId ? ' active' : '');
       btn.innerHTML = `<span>${escapeHtml(sub.shortName)}</span><span class="tab-cnt">${sub.count}</span>`;
-      btn.addEventListener('click', () => {
-        if (state.exam.active && !confirm('切换科目将退出当前模拟考，确认继续？')) return;
-        clearAutoNext();
-        stopExamTimer();
-        state.exam.active = false;
-        state.exam.finished = false;
-        els.examReportCard.classList.add('hidden');
-        state.subjectId = sub.id;
-        state.mode = 'all';
-        state.chapter = 'ALL';
-        state.typeFilter = 'ALL';
-        state.keyword = '';
-        els.searchInput.value = '';
-        populateFilters();
-        rebuildList(true);
-      });
+      btn.addEventListener('click', () => switchSubject(sub.id));
       els.subjectTabs.appendChild(btn);
     });
+
+    if (els.mobileSubjectSelect) {
+      els.mobileSubjectSelect.innerHTML = DATA.subjects.map((sub) =>
+        `<option value="${sub.id}">${escapeHtml(sub.shortName)} (${sub.count})</option>`
+      ).join('');
+      els.mobileSubjectSelect.value = state.subjectId;
+    }
   }
 
   function populateFilters() {
@@ -355,19 +422,28 @@
     });
 
     const pct = qs.length ? Math.round((done / qs.length) * 100) : 0;
+    const accStr = objDone ? `${Math.round((objOk / objDone) * 100)}%` : '--';
     document.getElementById('overallRate').textContent = `${pct}%`;
     document.getElementById('progressBar').style.width = `${pct}%`;
     document.getElementById('metricDone').textContent = `${done}/${qs.length}`;
-    document.getElementById('metricAcc').textContent = objDone ? `${Math.round((objOk / objDone) * 100)}%` : '--';
+    document.getElementById('metricAcc').textContent = accStr;
     document.getElementById('metricWrong').textContent = String(wrongCnt);
     document.getElementById('metricWeak').textContent = String(weakCnt);
+
+    // 同步紧凑进度磁贴摘要
+    const cDone = document.getElementById('compactDone');
+    const cAcc = document.getElementById('compactAcc');
+    const cWrong = document.getElementById('compactWrong');
+    if (cDone) cDone.textContent = `${done}/${qs.length}`;
+    if (cAcc) cAcc.textContent = accStr;
+    if (cWrong) cWrong.textContent = String(wrongCnt);
 
     document.getElementById('countAll').textContent = String(qs.length);
     document.getElementById('countUnanswered').textContent = String(unansweredCnt);
     document.getElementById('countWrong').textContent = String(wrongCnt);
     document.getElementById('countWeak').textContent = String(weakCnt);
 
-    document.querySelectorAll('#modeNav .mode-item').forEach((btn) => {
+    document.querySelectorAll('#modeNav .mode-tile').forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.mode === state.mode);
     });
   }
@@ -638,12 +714,74 @@
   }
 
   // =========================================================
-  // 题号网格渲染
+  // 统一二次确认弹窗
   // =========================================================
+  let confirmCallback = null;
+
+  function openConfirmDialog({ title, message, okText = '确认', onConfirm }) {
+    els.confirmTitle.textContent = title;
+    els.confirmMsg.textContent = message;
+    els.confirmOkBtn.textContent = okText;
+    confirmCallback = onConfirm;
+    els.confirmModal.classList.remove('hidden');
+  }
+
+  function closeConfirmDialog() {
+    els.confirmModal.classList.add('hidden');
+    confirmCallback = null;
+  }
+
+  els.confirmCancelBtn.addEventListener('click', closeConfirmDialog);
+  els.confirmCloseBtn.addEventListener('click', closeConfirmDialog);
+  els.confirmModal.addEventListener('click', (e) => {
+    if (e.target === els.confirmModal) closeConfirmDialog();
+  });
+  els.confirmOkBtn.addEventListener('click', () => {
+    const fn = confirmCallback;
+    closeConfirmDialog();
+    if (typeof fn === 'function') fn();
+  });
+
+  // =========================================================
+  // 版本更新公告弹窗（仅在新版本首次打开时自动弹一次）
+  // =========================================================
+  function openReleaseModal() {
+    if (!els.releaseModal) return;
+    els.releaseVersionTag.textContent = APP_RELEASE.version;
+    els.releaseDateText.textContent = APP_RELEASE.date;
+    els.releaseList.innerHTML = APP_RELEASE.items.map((it) =>
+      `<li><span class="release-item-title">${escapeHtml(it.title)}</span>${escapeHtml(it.desc)}</li>`
+    ).join('');
+    els.releaseModal.classList.remove('hidden');
+  }
+
+  function closeReleaseModal() {
+    if (!els.releaseModal) return;
+    els.releaseModal.classList.add('hidden');
+    try { localStorage.setItem(RELEASE_KEY, APP_RELEASE.version); } catch (_) {}
+  }
+
+  if (els.releaseCloseBtn) els.releaseCloseBtn.addEventListener('click', closeReleaseModal);
+  if (els.releaseAckBtn) els.releaseAckBtn.addEventListener('click', closeReleaseModal);
+  if (els.releaseModal) {
+    els.releaseModal.addEventListener('click', (e) => {
+      if (e.target === els.releaseModal) closeReleaseModal();
+    });
+  }
+  if (els.openReleaseBtn) {
+    els.openReleaseBtn.textContent = `更新说明 (${APP_RELEASE.version})`;
+    els.openReleaseBtn.addEventListener('click', openReleaseModal);
+  }
+
+  // 题号导航渲染
   function renderGrid() {
     els.qGrid.innerHTML = '';
     const ids = state.filteredIds;
     els.navSummary.textContent = ids.length ? `${state.currentIndex + 1} / ${ids.length}` : '0 / 0';
+    if (els.resetStatusBtn) {
+      const showReset = state.mode === 'all' && !state.exam.active && ids.length > 0;
+      els.resetStatusBtn.classList.toggle('hidden', !showReset);
+    }
 
     ids.forEach((id, idx) => {
       const btn = document.createElement('button');
@@ -856,10 +994,17 @@
       ? `<button class="btn" id="retryBtn">重做本题</button>`
       : '';
 
+    const cornerRemoveHtml = (state.mode === 'wrong' && !inActiveExam && rec.inWrongBook)
+      ? `<button class="corner-remove-btn" id="cornerRemoveWrongBtn">移出错题本</button>`
+      : '';
+
     els.quizCard.innerHTML = `
       <div class="q-header">
         <div class="q-tags">${tagsHtml}</div>
-        <span class="mono muted" style="font-size:12.5px;">${state.currentIndex + 1} / ${ids.length}</span>
+        <div class="q-header-right">
+          ${cornerRemoveHtml}
+          <span class="mono muted" style="font-size:12.5px;">${state.currentIndex + 1} / ${ids.length}</span>
+        </div>
       </div>
       <div class="q-stem">${escapeHtml(q.stem)}</div>
       ${codeHtml}
@@ -981,20 +1126,39 @@
         delete state.sessionDraftSel[q.id];
         delete state.sessionFillVals[q.id];
         delete state.optionOrderMap[q.id];
-        renderAll();
-      });
-    }
-
-    const removeWrongBtn = document.getElementById('removeWrongBtn');
-    if (removeWrongBtn) {
-      removeWrongBtn.addEventListener('click', () => {
         const rec = getRec(q.id);
-        rec.inWrongBook = false;
-        rec.wrongStreak = 0;
+        rec.status = null;
+        rec.mastery = null;
         saveProgress();
         renderAll();
       });
     }
+
+    function handleRemoveFromWrongBook() {
+      openConfirmDialog({
+        title: '移出错题本',
+        message: '确定将本题移出错题本吗？移出后本题的正误状态也会恢复为未做。',
+        okText: '确认移出',
+        onConfirm: () => {
+          const rec = getRec(q.id);
+          rec.inWrongBook = false;
+          rec.wrongStreak = 0;
+          rec.status = null;
+          state.sessionSubmitted[q.id] = false;
+          delete state.sessionDraftSel[q.id];
+          delete state.sessionFillVals[q.id];
+          saveProgress();
+          if (state.mode === 'wrong') rebuildList(false);
+          else renderAll();
+        },
+      });
+    }
+
+    const removeWrongBtn = document.getElementById('removeWrongBtn');
+    if (removeWrongBtn) removeWrongBtn.addEventListener('click', handleRemoveFromWrongBook);
+
+    const cornerRemoveWrongBtn = document.getElementById('cornerRemoveWrongBtn');
+    if (cornerRemoveWrongBtn) cornerRemoveWrongBtn.addEventListener('click', handleRemoveFromWrongBook);
 
     const markFillOkBtn = document.getElementById('markFillOkBtn');
     if (markFillOkBtn) {
@@ -1263,14 +1427,83 @@
   if (els.closeSidebarBtn) els.closeSidebarBtn.addEventListener('click', closeSidebar);
   if (els.sidebarBackdrop) els.sidebarBackdrop.addEventListener('click', closeSidebar);
 
+  // 手机端抽屉双页签切换（题号与进度 | 模式与筛选）
+  if (els.sidebarTabs) {
+    els.sidebarTabs.querySelectorAll('.sidebar-tab').forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const key = tab.dataset.stab;
+        els.sidebarPanel.setAttribute('data-mobile-tab', key);
+        els.sidebarTabs.querySelectorAll('.sidebar-tab').forEach((t) => {
+          t.classList.toggle('active', t === tab);
+        });
+      });
+    });
+  }
+
+  // 可折叠进度磁贴切换
+  function toggleProgressTile() {
+    if (!els.progressPanel) return;
+    const isCollapsed = els.progressPanel.classList.toggle('collapsed');
+    els.progressToggle.setAttribute('aria-expanded', String(!isCollapsed));
+    if (els.progressToggleLabel) {
+      els.progressToggleLabel.textContent = isCollapsed ? '展开' : '收起';
+    }
+  }
+  if (els.progressToggle) {
+    els.progressToggle.addEventListener('click', toggleProgressTile);
+    els.progressToggle.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        toggleProgressTile();
+      }
+    });
+  }
+
+  // 手机端科目下拉切换
+  if (els.mobileSubjectSelect) {
+    els.mobileSubjectSelect.addEventListener('change', (e) => {
+      switchSubject(e.target.value);
+    });
+  }
+
+  // 手机端搜索图标折叠展开
+  if (els.mobileSearchBtn && els.mobileSearchBar) {
+    els.mobileSearchBtn.addEventListener('click', () => {
+      const willOpen = els.mobileSearchBar.classList.contains('hidden');
+      els.mobileSearchBar.classList.toggle('hidden', !willOpen);
+      els.mobileSearchBtn.classList.toggle('active', willOpen);
+      if (willOpen && els.mobileSearchInput) {
+        els.mobileSearchInput.focus();
+      }
+    });
+  }
+
+  // 响应式动态挂载筛选控件：桌面端在右侧卡片上方，手机端在目录抽屉“模式与筛选”内
+  const mobileMedia = window.matchMedia('(max-width: 900px)');
+  function syncResponsiveLayout() {
+    if (!els.filterControls || !els.desktopFilterSlot || !els.mobileFilterSlot) return;
+    if (mobileMedia.matches) {
+      if (els.filterControls.parentElement !== els.mobileFilterSlot) {
+        els.mobileFilterSlot.appendChild(els.filterControls);
+      }
+    } else {
+      if (els.filterControls.parentElement !== els.desktopFilterSlot) {
+        els.desktopFilterSlot.appendChild(els.filterControls);
+      }
+      if (sidebarOpen) closeSidebar();
+    }
+  }
+  if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', syncResponsiveLayout);
+  else if (mobileMedia.addListener) mobileMedia.addListener(syncResponsiveLayout);
+  syncResponsiveLayout();
+
   // =========================================================
   // 全局事件绑定
   // =========================================================
-  document.querySelectorAll('#modeNav .mode-item').forEach((btn) => {
+  document.querySelectorAll('#modeNav .mode-tile').forEach((btn) => {
     btn.addEventListener('click', () => {
       const m = btn.dataset.mode;
       closeSidebar();
-      if (m === 'exam') { startExam(); return; }
       if (state.exam.active && !confirm('切换模式将退出当前模拟考，确认继续？')) return;
       clearAutoNext();
       stopExamTimer();
@@ -1281,6 +1514,13 @@
       rebuildList(true);
     });
   });
+
+  if (els.startExamBtn) {
+    els.startExamBtn.addEventListener('click', () => {
+      closeSidebar();
+      startExam();
+    });
+  }
 
   els.chapterSelect.addEventListener('change', (e) => {
     state.chapter = e.target.value;
@@ -1311,10 +1551,14 @@
     savePrefs();
   });
 
-  els.searchInput.addEventListener('input', (e) => {
-    state.keyword = e.target.value;
+  function handleSearchInput(val) {
+    state.keyword = val;
+    if (els.searchInput && els.searchInput.value !== val) els.searchInput.value = val;
+    if (els.mobileSearchInput && els.mobileSearchInput.value !== val) els.mobileSearchInput.value = val;
     rebuildList(true);
-  });
+  }
+  if (els.searchInput) els.searchInput.addEventListener('input', (e) => handleSearchInput(e.target.value));
+  if (els.mobileSearchInput) els.mobileSearchInput.addEventListener('input', (e) => handleSearchInput(e.target.value));
 
   els.exitExamBtn.addEventListener('click', () => {
     if (!state.exam.finished && !confirm('确定退出本次模拟考？当前未交卷作答不会计入统计。')) return;
@@ -1342,6 +1586,33 @@
     });
   });
 
+  if (els.resetStatusBtn) {
+    els.resetStatusBtn.addEventListener('click', () => {
+      const targetIds = [...state.filteredIds];
+      if (!targetIds.length) return;
+      openConfirmDialog({
+        title: '重置题目状态',
+        message: `确定将当前列表中的 ${targetIds.length} 道题目正误状态重置为未做吗？（仅重置正误颜色与掌握度，保留错题本记录与个人备忘）`,
+        okText: '确认重置',
+        onConfirm: () => {
+          clearAutoNext();
+          targetIds.forEach((id) => {
+            const rec = progress.records[id];
+            if (rec) {
+              rec.status = null;
+              rec.mastery = null;
+            }
+            state.sessionSubmitted[id] = false;
+            delete state.sessionDraftSel[id];
+            delete state.sessionFillVals[id];
+          });
+          saveProgress();
+          renderAll();
+        },
+      });
+    });
+  }
+
   els.resetSubjectBtn.addEventListener('click', () => {
     const sub = DATA.subjects.find((s) => s.id === state.subjectId);
     if (!confirm(`确定清空【${sub ? sub.shortName : ''}】的所有刷题进度与错题记录吗？此操作不可撤销。`)) return;
@@ -1355,8 +1626,8 @@
     rebuildList(true);
   });
 
-  // 导出 / 导入进度
-  els.exportBtn.addEventListener('click', () => {
+  // 导出 / 导入进度（桌面端与手机抽屉共用）
+  function triggerExport() {
     const blob = new Blob([JSON.stringify(progress, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -1364,9 +1635,12 @@
     a.download = `final-exam-progress-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-  });
+  }
 
-  els.importBtn.addEventListener('click', () => els.importFile.click());
+  if (els.exportBtn) els.exportBtn.addEventListener('click', triggerExport);
+  if (els.mobileExportBtn) els.mobileExportBtn.addEventListener('click', triggerExport);
+  if (els.importBtn) els.importBtn.addEventListener('click', () => els.importFile.click());
+  if (els.mobileImportBtn) els.mobileImportBtn.addEventListener('click', () => els.importFile.click());
   els.importFile.addEventListener('change', (e) => {
     const file = e.target.files[0];
     if (!file) return;
@@ -1392,6 +1666,8 @@
   document.addEventListener('keydown', (e) => {
     const tag = (document.activeElement && document.activeElement.tagName || '').toLowerCase();
     if (e.key === 'Escape') {
+      if (!els.confirmModal.classList.contains('hidden')) { closeConfirmDialog(); return; }
+      if (els.releaseModal && !els.releaseModal.classList.contains('hidden')) { closeReleaseModal(); return; }
       if (drawerOpen) { closeDrawer(); return; }
       if (sidebarOpen) { closeSidebar(); return; }
       if (!els.statsModal.classList.contains('hidden')) { els.statsModal.classList.add('hidden'); return; }
@@ -1402,7 +1678,7 @@
       else openDrawer();
       return;
     }
-    if (drawerOpen || !els.statsModal.classList.contains('hidden')) return;
+    if (!els.confirmModal.classList.contains('hidden') || (els.releaseModal && !els.releaseModal.classList.contains('hidden')) || drawerOpen || !els.statsModal.classList.contains('hidden')) return;
 
     const ids = state.filteredIds;
     if (!ids.length) return;
@@ -1428,6 +1704,13 @@
 
   populateFilters();
   rebuildList(true);
+
+  // 检测版本更新，首次进入新版本时弹一次更新说明
+  try {
+    if (localStorage.getItem(RELEASE_KEY) !== APP_RELEASE.version) {
+      openReleaseModal();
+    }
+  } catch (_) {}
 
   // 注册 PWA Service Worker（仅在 HTTP/HTTPS 托管环境下启用，本地双击 file:// 静默跳过）
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
