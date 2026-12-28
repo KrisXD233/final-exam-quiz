@@ -1,4 +1,4 @@
-const CACHE_NAME = 'final-exam-quiz-v1.2';
+const CACHE_NAME = 'final-exam-quiz-v1.3';
 const PRECACHE_ASSETS = [
   './',
   './index.html',
@@ -26,7 +26,8 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
-// Network-First：联网时获取最新版并刷新缓存，断网或超时自动回退本地缓存
+// 缓存优先 + 后台静默更新（Stale-While-Revalidate）：
+// 命中缓存时立即秒开，同时在后台静默拉取最新版刷新缓存供下次使用
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
 
@@ -34,22 +35,23 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
 
   event.respondWith(
-    fetch(event.request)
-      .then((response) => {
-        if (response && response.status === 200) {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-        }
-        return response;
-      })
-      .catch(() =>
-        caches.match(event.request).then((cached) => {
-          if (cached) return cached;
+    caches.match(event.request).then((cached) => {
+      const networkFetch = fetch(event.request)
+        .then((response) => {
+          if (response && response.status === 200) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          }
+          return response;
+        })
+        .catch(() => {
           if (event.request.mode === 'navigate') {
             return caches.match('./index.html');
           }
-          return Response.error();
-        })
-      )
+          return cached || Response.error();
+        });
+
+      return cached || networkFetch;
+    })
   );
 });
