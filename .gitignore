@@ -1,0 +1,7 @@
+# 本地解析脚本（含本机路径）与临时样板文件，仅保留在本地，不推送到公开仓库
+scripts/
+style_preview.html
+start.bat
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-mode="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#3b5bdb" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="期末自测" />
+  <title>期末自测</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon.svg" />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div class="app">
+    <!-- 顶部栏 -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="icon-btn mobile-only" id="mobileMenuBtn" aria-label="打开题号与筛选">目录</button>
+        <span class="app-title">期末自测</span>
+        <nav class="subject-tabs" id="subjectTabs" aria-label="科目切换"></nav>
+      </div>
+      <div class="topbar-right">
+        <div class="search-wrap">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="搜索题干或考点..." autocomplete="off" />
+        </div>
+        <button class="icon-btn" id="cheatsheetBtn" title="打开当前科目考前速查（快捷键 C）">速查</button>
+        <button class="icon-btn" id="statsModalBtn" title="章节掌握度与模拟考统计">统计</button>
+        <button class="icon-btn" id="exportBtn" title="导出学习进度 JSON">导出</button>
+        <button class="icon-btn" id="importBtn" title="导入学习进度 JSON">导入</button>
+        <input type="file" id="importFile" accept=".json" hidden />
+        <button class="icon-btn" id="themeToggle" title="切换浅色/深色模式">深色</button>
+      </div>
+    </header>
+
+    <!-- 模拟考状态横幅（仅模拟考激活时显示） -->
+    <div class="exam-banner hidden" id="examBanner">
+      <div class="exam-banner-info">
+        <span class="exam-badge">模拟考进行中</span>
+        <span id="examProgressText">已答 0 / 0</span>
+        <span class="exam-timer" id="examTimer">60:00</span>
+      </div>
+      <div class="exam-banner-actions">
+        <button class="btn btn-sm" id="exitExamBtn">退出模拟</button>
+        <button class="btn btn-sm btn-primary" id="finishExamBtn">交卷判分</button>
+      </div>
+    </div>
+
+    <!-- 移动端侧栏遮罩 -->
+    <div class="drawer-backdrop hidden" id="sidebarBackdrop"></div>
+
+    <!-- 主体布局 -->
+    <div class="workspace">
+      <!-- 左侧边栏（手机端自动变为左侧滑出抽屉） -->
+      <aside class="sidebar" id="sidebarPanel">
+        <div class="sidebar-mobile-head mobile-only">
+          <span>进度、筛选与题号</span>
+          <button class="icon-btn" id="closeSidebarBtn">关闭</button>
+        </div>
+        <!-- 进度概览 -->
+        <section class="panel">
+          <div class="panel-head">
+            <span>当前科目进度</span>
+            <span class="mono" id="overallRate">0%</span>
+          </div>
+          <div class="metrics">
+            <div class="metric">
+              <div class="metric-val mono" id="metricDone">0</div>
+              <div class="metric-label">已测题数</div>
+            </div>
+            <div class="metric">
+              <div class="metric-val mono" id="metricAcc">--</div>
+              <div class="metric-label">客观正确率</div>
+            </div>
+            <div class="metric">
+              <div class="metric-val mono" id="metricWrong">0</div>
+              <div class="metric-label">错题数</div>
+            </div>
+            <div class="metric">
+              <div class="metric-val mono" id="metricWeak">0</div>
+              <div class="metric-label">模糊/不会</div>
+            </div>
+          </div>
+          <div class="progress-track">
+            <div class="progress-bar" id="progressBar" style="width: 0%"></div>
+          </div>
+        </section>
+
+        <!-- 练习模式 -->
+        <section class="panel">
+          <div class="panel-head"><span>练习模式</span></div>
+          <div class="mode-nav" id="modeNav">
+            <button class="mode-item active" data-mode="all">
+              <span>全部题目</span>
+              <span class="mono count" id="countAll">0</span>
+            </button>
+            <button class="mode-item" data-mode="unanswered">
+              <span>未做题目</span>
+              <span class="mono count" id="countUnanswered">0</span>
+            </button>
+            <button class="mode-item" data-mode="wrong">
+              <span>错题本</span>
+              <span class="mono count" id="countWrong">0</span>
+            </button>
+            <button class="mode-item" data-mode="weak">
+              <span>待强化（不会 / 模糊）</span>
+              <span class="mono count" id="countWeak">0</span>
+            </button>
+            <button class="mode-item" data-mode="exam">
+              <span>开始模拟考</span>
+              <span class="mono count" id="countExam">组卷</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 筛选条件 -->
+        <section class="panel">
+          <div class="panel-head">
+            <span>筛选与刷题设置</span>
+          </div>
+          <div class="filter-group">
+            <label class="field-label" for="chapterSelect">章节 / 模块</label>
+            <select id="chapterSelect" class="select"></select>
+          </div>
+          <div class="filter-group">
+            <label class="field-label" for="typeSelect">题型</label>
+            <select id="typeSelect" class="select"></select>
+          </div>
+          <div class="toggle-grid">
+            <label class="inline-check" title="随机打乱题目顺序">
+              <input type="checkbox" id="shuffleToggle" />
+              <span>题目乱序</span>
+            </label>
+            <label class="inline-check" title="每次打乱单选/多选的选项顺序，防止背字母">
+              <input type="checkbox" id="shuffleOptToggle" />
+              <span>选项乱序</span>
+            </label>
+            <label class="inline-check" title="单选/判断点选即判，答对自动切下一题">
+              <input type="checkbox" id="fastModeToggle" />
+              <span>极速刷题</span>
+            </label>
+          </div>
+        </section>
+
+        <!-- 答题卡 -->
+        <section class="panel">
+          <div class="panel-head">
+            <span>题号导航</span>
+            <span class="mono muted" id="navSummary">0 / 0</span>
+          </div>
+          <div class="q-grid" id="qGrid"></div>
+        </section>
+      </aside>
+
+      <!-- 右侧主做题区 -->
+      <main class="main-area">
+        <!-- 模拟考成绩单（交卷后显示） -->
+        <section class="card hidden" id="examReportCard"></section>
+
+        <!-- 做题主卡片 -->
+        <section class="card" id="quizCard"></section>
+
+        <footer class="footer-hint">
+          <span class="desktop-only">快捷键：1-4 选择选项 · Enter 提交 / 下一题 · 左右方向键切题 · C 打开速查</span>
+          <button class="link-btn" id="resetSubjectBtn">清空当前科目记录</button>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- 统计与模拟考历史弹窗 -->
+  <div class="modal-backdrop hidden" id="statsModal">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-tabs" id="statsModalTabs">
+          <button class="modal-tab active" data-stats-tab="chapters">章节掌握度</button>
+          <button class="modal-tab" data-stats-tab="history">模拟考记录</button>
+        </div>
+        <button class="icon-btn" id="closeStatsModal">关闭</button>
+      </div>
+      <div class="modal-body" id="statsModalBody"></div>
+    </div>
+  </div>
+
+  <!-- 考前速查右侧抽屉 -->
+  <div class="drawer-backdrop hidden" id="drawerBackdrop"></div>
+  <aside class="drawer" id="cheatsheetDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div class="drawer-tabs" id="drawerTabs"></div>
+      <button class="icon-btn" id="closeDrawerBtn">关闭</button>
+    </div>
+    <div class="drawer-search">
+      <input id="drawerSearchInput" type="search" placeholder="在当前速查中筛选关键词（如 店招 / DNS / yield / sort）..." autocomplete="off" />
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <script src="./data/questions_bundle.js"></script>
+  <script src="./data/cheatsheet_data.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4694 @@
+[
+  {
+    "id": "nm-calc-1",
+    "subject": "new_media",
+    "chapter": "计算题专项",
+    "type": "subjective",
+    "typeLabel": "计算题",
+    "stem": "店铺 PV 为 13000，人均访问量 13/人。总销售额为 250000 元，客单价为 1500 元。 问：店铺 UV 实际多少人？店铺下单人数多少人？店铺转化率是多少？",
+    "answerText": "1. 店铺 UV = 13000 ÷ 13 = 1000 人\n2. 店铺下单人数 = 250000 ÷ 1500 ≈ 166.67 人（人数取整为 167 人）\n3. 店铺转化率 = 166.67 ÷ 1000 × 100% ≈ 16.67%（若按取整后 167 人计算，则为 16.7%）",
+    "rubric": [
+      {
+        "text": "1. 店铺 UV = 13000 ÷ 13 = 1000 人",
+        "score": "步骤"
+      },
+      {
+        "text": "2. 店铺下单人数 = 250000 ÷ 1500 ≈ 166.67 人（人数取整为 167 人）",
+        "score": "步骤"
+      },
+      {
+        "text": "3. 店铺转化率 = 166.67 ÷ 1000 × 100% ≈ 16.67%（若按取整后 167 人计算，则为 16.7%）",
+        "score": "步骤"
+      }
+    ],
+    "explanation": "1. 店铺 UV = 13000 ÷ 13 = 1000 人\n2. 店铺下单人数 = 250000 ÷ 1500 ≈ 166.67 人（人数取整为 167 人）\n3. 店铺转化率 = 166.67 ÷ 1000 × 100% ≈ 16.67%（若按取整后 167 人计算，则为 16.7%）"
+  },
+  {
+    "id": "nm-calc-2",
+    "subject": "new_media",
+    "chapter": "计算题专项",
+    "type": "subjective",
+    "typeLabel": "计算题",
+    "stem": "店铺自然 UV 为 4000 人，通过推广优化后付费展现量为 15000 次，点击率为 20%。店铺实际下单人数为 2000 人，实际销售额为 230000 元。 问：店铺转化率是多少？客单价是多少？带来的付费 UV 多少？",
+    "answerText": "1. 带来的付费 UV（需先算此项以求总 UV）= 15000 × 20% = 3000 人\n2. 店铺总 UV = 4000 + 3000 = 7000 人  ⇒  店铺转化率 = 2000 ÷ 7000 × 100% ≈ 28.57%\n3. 客单价 = 230000 ÷ 2000 = 115 元",
+    "rubric": [
+      {
+        "text": "1. 带来的付费 UV（需先算此项以求总 UV）= 15000 × 20% = 3000 人",
+        "score": "步骤"
+      },
+      {
+        "text": "2. 店铺总 UV = 4000 + 3000 = 7000 人  ⇒  店铺转化率 = 2000 ÷ 7000 × 100% ≈ 28.57%",
+        "score": "步骤"
+      },
+      {
+        "text": "3. 客单价 = 230000 ÷ 2000 = 115 元",
+        "score": "步骤"
+      }
+    ],
+    "explanation": "1. 带来的付费 UV（需先算此项以求总 UV）= 15000 × 20% = 3000 人\n2. 店铺总 UV = 4000 + 3000 = 7000 人  ⇒  店铺转化率 = 2000 ÷ 7000 × 100% ≈ 28.57%\n3. 客单价 = 230000 ÷ 2000 = 115 元"
+  },
+  {
+    "id": "nm-calc-3",
+    "subject": "new_media",
+    "chapter": "计算题专项",
+    "type": "subjective",
+    "typeLabel": "计算题",
+    "stem": "店铺直通车点击成本 0.5 元/次，CPM 展现量是 14500 次，实际花费为 290 元，点击率为 12%。店铺直通车 转化率为 15%，CPM 下单人数为 25 人。 问：店铺 CPM 转化率是多少？选择哪个推广方式更合适？",
+    "answerText": "1. CPM 点击量 = 14500 × 12% = 1740 次（人）  ⇒  店铺 CPM 转化率 = 25 ÷ 1740 × 100% ≈ 1.44%\n2. 两种推广方式对比：\n• 按单笔成交成本：CPM = 290 ÷ 25 = 11.6 元/单（虽单次点击仅 290÷1740 ≈ 0.17 元，但转化率极低）；\n直通车 = 0.5 ÷ 15% ≈ 3.33 元/单。\n• 按同等花费 290 元：CPM 成交 25 人；直通车可得点击 290 ÷ 0.5 = 580 次，成交 580 × 15% = 87 人。\n3. 结论：选择 直通车 更合适（转化率高、获客成本更低、同等预算成交量远高于 CPM）。",
+    "rubric": [
+      {
+        "text": "1. CPM 点击量 = 14500 × 12% = 1740 次（人）  ⇒  店铺 CPM 转化率 = 25 ÷ 1740 × 100% ≈ 1.44%",
+        "score": "步骤"
+      },
+      {
+        "text": "2. 两种推广方式对比：",
+        "score": "步骤"
+      },
+      {
+        "text": "3. 结论：选择 直通车 更合适（转化率高、获客成本更低、同等预算成交量远高于 CPM）。",
+        "score": "步骤"
+      }
+    ],
+    "explanation": "1. CPM 点击量 = 14500 × 12% = 1740 次（人）  ⇒  店铺 CPM 转化率 = 25 ÷ 1740 × 100% ≈ 1.44%\n2. 两种推广方式对比：\n• 按单笔成交成本：CPM = 290 ÷ 25 = 11.6 元/单（虽单次点击仅 290÷1740 ≈ 0.17 元，但转化率极低）；\n直通车 = 0.5 ÷ 15% ≈ 3.33 元/单。\n• 按同等花费 290 元：CPM 成交 25 人；直通车可得点击 290 ÷ 0.5 = 580 次，成交 580 × 15% = 87 人。\n3. 结论：选择 直通车 更合适（转化率高、获客成本更低、同等预算成交量远高于 CPM）。"
+  },
+  {
+    "id": "nm-single-1",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "淘宝网在哪一年由阿里巴巴创立。（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "2001"
+      },
+      {
+        "key": "B",
+        "text": "2003"
+      },
+      {
+        "key": "C",
+        "text": "2004"
+      },
+      {
+        "key": "D",
+        "text": "2005"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "原卷标准答案：B。"
+  },
+  {
+    "id": "nm-single-2",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列关于电子商务的说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "电子商务的本质是技术"
+      },
+      {
+        "key": "B",
+        "text": "电子商务就是建网店"
+      },
+      {
+        "key": "C",
+        "text": "电子商务是泡沫"
+      },
+      {
+        "key": "D",
+        "text": "电子商务本质是商务"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-single-3",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "实现电子商务的前提条件是。（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "信息"
+      },
+      {
+        "key": "B",
+        "text": "人才"
+      },
+      {
+        "key": "C",
+        "text": "物流"
+      },
+      {
+        "key": "D",
+        "text": "电子信息技术"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-single-4",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列选项中，不属于B2C模式的电子商务平台是。（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "京东商城"
+      },
+      {
+        "key": "B",
+        "text": "淘宝网"
+      },
+      {
+        "key": "C",
+        "text": "天猫商城"
+      },
+      {
+        "key": "D",
+        "text": "聚美优品"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "原卷标准答案：B。"
+  },
+  {
+    "id": "nm-single-5",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列选项中，属于阿里巴巴批发网站的优势？",
+    "options": [
+      {
+        "key": "A",
+        "text": "商品种类单一"
+      },
+      {
+        "key": "B",
+        "text": "平台技术欠缺"
+      },
+      {
+        "key": "C",
+        "text": "服务措施完善，交易过程标准化"
+      },
+      {
+        "key": "D",
+        "text": "评价体系不合理"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "原卷标准答案：C。"
+  },
+  {
+    "id": "nm-single-6",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "网上开店最基本的硬件条件不包括。（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "电脑一台（可以上网）"
+      },
+      {
+        "key": "B",
+        "text": "手机一部"
+      },
+      {
+        "key": "C",
+        "text": "数码相机一台"
+      },
+      {
+        "key": "D",
+        "text": "在当地工商部门注册"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-single-7",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "一个淘宝会员能在淘宝开几家店铺？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "三家"
+      },
+      {
+        "key": "B",
+        "text": "一家"
+      },
+      {
+        "key": "C",
+        "text": "两家"
+      },
+      {
+        "key": "D",
+        "text": "没限制"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "原卷标准答案：B。"
+  },
+  {
+    "id": "nm-single-8",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "目前支付宝实名认证不支持的身份证件是。（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "身份证"
+      },
+      {
+        "key": "B",
+        "text": "护照"
+      },
+      {
+        "key": "C",
+        "text": "户口"
+      },
+      {
+        "key": "D",
+        "text": "军官证"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-single-9",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "淘宝卖家的基本义务是什么？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "24小时发货义务"
+      },
+      {
+        "key": "B",
+        "text": "无条件退换货义务"
+      },
+      {
+        "key": "C",
+        "text": "包邮义务"
+      },
+      {
+        "key": "D",
+        "text": "商品如实描述义务"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-single-10",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "请选择商品没有放错类目的情况。（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "女表放在男表下"
+      },
+      {
+        "key": "B",
+        "text": "手表盒放在男表下"
+      },
+      {
+        "key": "C",
+        "text": "表带放在手表配件下"
+      },
+      {
+        "key": "D",
+        "text": "项链放在戒指下"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "原卷标准答案：C。"
+  },
+  {
+    "id": "nm-single-11",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "以下选项中，不可能导致宝贝上架失败的原因是。（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "宝贝图片存在盗链"
+      },
+      {
+        "key": "B",
+        "text": "宝贝属性没有填写"
+      },
+      {
+        "key": "C",
+        "text": "宝贝品牌没有填写"
+      },
+      {
+        "key": "D",
+        "text": "与其他宝贝上架时间重复"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-single-12",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "在商品标题中”女鞋“和”数码相机“都属于哪一类关键词？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "品牌"
+      },
+      {
+        "key": "B",
+        "text": "属性"
+      },
+      {
+        "key": "C",
+        "text": "促销"
+      },
+      {
+        "key": "D",
+        "text": "评价"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "原卷标准答案：B。"
+  },
+  {
+    "id": "nm-single-13",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "女装/女士精品类目下，以下商品发布在正确的二三类目下的是？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "带帽套头卫衣发布在开衫下"
+      },
+      {
+        "key": "B",
+        "text": "披肩发布在短外套下"
+      },
+      {
+        "key": "C",
+        "text": "休闲女士中裤发布在七分裤下"
+      },
+      {
+        "key": "D",
+        "text": "抹胸型礼服发布在一字肩下"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "原卷标准答案：B。"
+  },
+  {
+    "id": "nm-single-14",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下面哪一个不是淘宝助理具有的功能？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "上传商品"
+      },
+      {
+        "key": "B",
+        "text": "批量下载宝贝"
+      },
+      {
+        "key": "C",
+        "text": "编辑交易"
+      },
+      {
+        "key": "D",
+        "text": "退款"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-single-15",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "以下哪种情况属于类目错放？（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "碗放在餐具类目"
+      },
+      {
+        "key": "B",
+        "text": "叉、勺放在餐具类目"
+      },
+      {
+        "key": "C",
+        "text": "不锈钢蒸锅放在餐具类目"
+      },
+      {
+        "key": "D",
+        "text": "碟子、盘子放在餐具类目"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "原卷标准答案：C。"
+  },
+  {
+    "id": "nm-single-16",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "淘宝对卖家发布商品的数量有什么限制？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "信用等级高就没有限制"
+      },
+      {
+        "key": "B",
+        "text": "有限制，有些情况可能一件都不可以发布"
+      },
+      {
+        "key": "C",
+        "text": "完全没限制"
+      },
+      {
+        "key": "D",
+        "text": "有限制，但至少可以发100件"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-single-17",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "淘宝旺铺专业版费用是（）一个月。",
+    "options": [
+      {
+        "key": "A",
+        "text": "20"
+      },
+      {
+        "key": "B",
+        "text": "30"
+      },
+      {
+        "key": "C",
+        "text": "50"
+      },
+      {
+        "key": "D",
+        "text": "90"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "原卷标准答案：C。"
+  },
+  {
+    "id": "nm-single-18",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "如果未购买淘宝的基础模板的话，那么使用的模板是？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "左右分栏"
+      },
+      {
+        "key": "B",
+        "text": "上下分栏"
+      },
+      {
+        "key": "C",
+        "text": "前后分栏"
+      },
+      {
+        "key": "D",
+        "text": "高低分栏"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "原卷标准答案：A。"
+  },
+  {
+    "id": "nm-single-19",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "在装修淘宝店铺时，店招的高度一般为（）个像素。",
+    "options": [
+      {
+        "key": "A",
+        "text": "80"
+      },
+      {
+        "key": "B",
+        "text": "100"
+      },
+      {
+        "key": "C",
+        "text": "150"
+      },
+      {
+        "key": "D",
+        "text": "200"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "原卷标准答案：C。"
+  },
+  {
+    "id": "nm-single-20",
+    "subject": "new_media",
+    "chapter": "单选题（20 题）",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "常见的banner图布局形式不包括哪一种？",
+    "options": [
+      {
+        "key": "A",
+        "text": "右图左字构图"
+      },
+      {
+        "key": "B",
+        "text": "左图右字构图"
+      },
+      {
+        "key": "C",
+        "text": "俩边图中间字构图"
+      },
+      {
+        "key": "D",
+        "text": "全屏文字构图"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-multi-1",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "电子商务的特点有哪些？（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "不受时间和空间的控制"
+      },
+      {
+        "key": "B",
+        "text": "成本低，效率高"
+      },
+      {
+        "key": "C",
+        "text": "信息传递更快捷"
+      },
+      {
+        "key": "D",
+        "text": "交易的中间环节少"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、C、D。"
+  },
+  {
+    "id": "nm-multi-2",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "凯乐公司是一家医疗结构，该公司投资电子商务，建立各种万维网的系统。下列应用中，属于B2C电子商务模式 的是。（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "一套电子采购系统加快了装运速度、减少库存，并降低成本"
+      },
+      {
+        "key": "B",
+        "text": "凯乐公司的内联网允许医生和其他雇员以电子化方式订购补给品、设备和服务"
+      },
+      {
+        "key": "C",
+        "text": "凯乐公司内联网有一项功能可以查询医生给每个病人开的药方"
+      },
+      {
+        "key": "D",
+        "text": "凯撒公司网站允许病人通过因特网和电子邮件向公司雇员预订或查询门诊时间"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原卷标准答案：D。"
+  },
+  {
+    "id": "nm-multi-3",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "按照商业模式划分，B2C电子商务可以分为（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "直销模式"
+      },
+      {
+        "key": "B",
+        "text": "商城模式"
+      },
+      {
+        "key": "C",
+        "text": "平台模式"
+      },
+      {
+        "key": "D",
+        "text": "团购模式"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、C、D。"
+  },
+  {
+    "id": "nm-multi-4",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "国内常见的B2B平台有哪些？（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "阿里巴巴"
+      },
+      {
+        "key": "B",
+        "text": "中国制造商"
+      },
+      {
+        "key": "C",
+        "text": "中国供应商"
+      },
+      {
+        "key": "D",
+        "text": "敦煌网"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、C、D。"
+  },
+  {
+    "id": "nm-multi-5",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "线上货源的优点有哪些？（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "种类繁多"
+      },
+      {
+        "key": "B",
+        "text": "价格透明"
+      },
+      {
+        "key": "C",
+        "text": "诚信风险大"
+      },
+      {
+        "key": "D",
+        "text": "库存压力小"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、D。"
+  },
+  {
+    "id": "nm-multi-6",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，关于批发市场进货技巧的说法正确的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "选择的每种商品都只进一小部分作为样品，通过样品去了解消费者的市场需求。"
+      },
+      {
+        "key": "B",
+        "text": "资金分散投入，产品种类平均分配。"
+      },
+      {
+        "key": "C",
+        "text": "大量进新货，不去顾忌需求量。"
+      },
+      {
+        "key": "D",
+        "text": "为避免麻烦，进货一次进满，以后不补货。"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "原卷标准答案：A、B。"
+  },
+  {
+    "id": "nm-multi-7",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "现在货源的有点有哪些？（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "实地感受"
+      },
+      {
+        "key": "B",
+        "text": "快速方便"
+      },
+      {
+        "key": "C",
+        "text": "种类有局限性"
+      },
+      {
+        "key": "D",
+        "text": "库存压力大"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "原卷标准答案：A、B。 注：原卷错别字，实为「线下货源的优点有哪些」",
+    "warning": "原卷勘误：题干写「现在货源的有点有哪些」，实为「线下货源的优点有哪些」，标准答案 A、B。"
+  },
+  {
+    "id": "nm-multi-8",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "支付宝的注册方法有哪些？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "手机号码注册"
+      },
+      {
+        "key": "B",
+        "text": "QQ号码注册"
+      },
+      {
+        "key": "C",
+        "text": "邮箱注册"
+      },
+      {
+        "key": "D",
+        "text": "微信号码注册"
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "原卷标准答案：A、C。"
+  },
+  {
+    "id": "nm-multi-9",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "注册支付宝账户要填写的信息是。（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "真实姓名"
+      },
+      {
+        "key": "B",
+        "text": "证件类型"
+      },
+      {
+        "key": "C",
+        "text": "证件号码"
+      },
+      {
+        "key": "D",
+        "text": "安全保护问题"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、C、D。"
+  },
+  {
+    "id": "nm-multi-10",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "入驻天猫店铺时有一些注意事项，下列选项中描述错误的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "选择店铺类型/品牌/类目时，如申请的是专营店需至少提交2个品牌"
+      },
+      {
+        "key": "B",
+        "text": "如果商家品牌不在招商品牌池内，需要先评估品牌实力，然后审核资质"
+      },
+      {
+        "key": "C",
+        "text": "天猫店铺品牌资质提交后，如果后期有更改需求，仍然可以更改"
+      },
+      {
+        "key": "D",
+        "text": "完成锁定保证金/缴纳年费操作24小时后，店铺才能发布商品"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "原卷标准答案：C。"
+  },
+  {
+    "id": "nm-multi-11",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "关于宝贝的发布技巧，说法正确的是。（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "最好将宝贝同时发布"
+      },
+      {
+        "key": "B",
+        "text": "商品选择在黄金时间段内上架"
+      },
+      {
+        "key": "C",
+        "text": "上架商品距离结束时间越近，在商品默认搜索中排名越靠前"
+      },
+      {
+        "key": "D",
+        "text": "将有特点的商品排在店铺推荐位上"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：B、C、D。"
+  },
+  {
+    "id": "nm-multi-12",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，对宝贝发布的相关描述正确的是？（ ）",
+    "options": [
+      {
+        "key": "A",
+        "text": "发布宝贝时，如果发布的是自创品牌，需要填写品牌信息，进行品牌申请"
+      },
+      {
+        "key": "B",
+        "text": "如需要批量发布宝贝，可以通过淘宝助理进行批量发布"
+      },
+      {
+        "key": "C",
+        "text": "设置商品的类目属性、标题、主题和详情页时，应尽可能全面，可以随意设置"
+      },
+      {
+        "key": "D",
+        "text": "发布宝贝时可先简单设置相关信息，后期进行修改"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "原卷标准答案：A、B。"
+  },
+  {
+    "id": "nm-multi-13",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "店铺装修中，应根据哪些因素确定装修风格？（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "店铺主营商品"
+      },
+      {
+        "key": "B",
+        "text": "目标消费人群的审美观"
+      },
+      {
+        "key": "C",
+        "text": "当前季节"
+      },
+      {
+        "key": "D",
+        "text": "即将进行的店铺活动"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、C、D。"
+  },
+  {
+    "id": "nm-multi-14",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "淘宝旺铺分为哪几类？",
+    "options": [
+      {
+        "key": "A",
+        "text": "旺铺专业版0"
+      },
+      {
+        "key": "B",
+        "text": "旺铺免费版0"
+      },
+      {
+        "key": "C",
+        "text": "旺铺基础版0"
+      },
+      {
+        "key": "D",
+        "text": "旺铺智能版"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、C、D。 注：原卷选项末尾多写了「0」，答案对应专业版、基础版、智能版",
+    "warning": "原卷勘误：选项末尾多写了字符「0」，答案对应专业版、基础版、智能版（A、C、D）。"
+  },
+  {
+    "id": "nm-multi-15",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "店铺装修时，店招必备要点有哪些？",
+    "options": [
+      {
+        "key": "A",
+        "text": "品牌logo和店铺名"
+      },
+      {
+        "key": "B",
+        "text": "品牌slogan"
+      },
+      {
+        "key": "C",
+        "text": "视觉点（促销信息，优惠信息等）"
+      },
+      {
+        "key": "D",
+        "text": "关注和收藏店铺入口"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、C、D。"
+  },
+  {
+    "id": "nm-multi-16",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "关于淘宝运营中所需要的各类图片尺寸大小，下列说法正确的有。（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "商品主图的尺寸：宽500*高500像素"
+      },
+      {
+        "key": "B",
+        "text": "商品图片的尺寸：宽500*高500像素，大小在120kb以内，要求JPG或GIF格式"
+      },
+      {
+        "key": "C",
+        "text": "店标图片的尺寸：宽100*高100像素，大小在80k以内，支持JPG或GIF格式"
+      },
+      {
+        "key": "D",
+        "text": "宝贝描述图片的尺寸：没有特殊要求，可根据需要宽700*高700像素，大小在100k以内。"
+      }
+    ],
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explanation": "原卷标准答案：B、C。"
+  },
+  {
+    "id": "nm-multi-17",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，属于网店店招组成部分的是？",
+    "options": [
+      {
+        "key": "A",
+        "text": "店铺名称"
+      },
+      {
+        "key": "B",
+        "text": "店铺口号"
+      },
+      {
+        "key": "C",
+        "text": "店铺logo"
+      },
+      {
+        "key": "D",
+        "text": "促销活动"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、C、D。"
+  },
+  {
+    "id": "nm-multi-18",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，哪些内容可以添加在店铺页尾。（）",
+    "options": [
+      {
+        "key": "A",
+        "text": "微信/微博链接"
+      },
+      {
+        "key": "B",
+        "text": "收藏按钮"
+      },
+      {
+        "key": "C",
+        "text": "店铺活动"
+      },
+      {
+        "key": "D",
+        "text": "发货须知"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、C、D。"
+  },
+  {
+    "id": "nm-multi-19",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，属于网店客服工作内容的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "销售接待"
+      },
+      {
+        "key": "B",
+        "text": "订单处理"
+      },
+      {
+        "key": "C",
+        "text": "售后服务"
+      },
+      {
+        "key": "D",
+        "text": "发货"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "原卷标准答案：A、B、C。"
+  },
+  {
+    "id": "nm-multi-20",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，关于网店客服工作意义的说法正确的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "降低推广成本"
+      },
+      {
+        "key": "B",
+        "text": "维系老顾客"
+      },
+      {
+        "key": "C",
+        "text": "塑造店铺形象"
+      },
+      {
+        "key": "D",
+        "text": "提高转化率"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：B、C、D。"
+  },
+  {
+    "id": "nm-multi-21",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，属于网店客服应掌握的技能和知识包括（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "产品知识"
+      },
+      {
+        "key": "B",
+        "text": "店铺活动"
+      },
+      {
+        "key": "C",
+        "text": "财务知识"
+      },
+      {
+        "key": "D",
+        "text": "支付流程与规则"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、D。"
+  },
+  {
+    "id": "nm-multi-22",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，关于卖家子账号领取数量的说法正确的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "３颗钻的淘宝店，可以免费领取１１个"
+      },
+      {
+        "key": "B",
+        "text": "１皇冠淘宝店可以免费领取２１个子账号"
+      },
+      {
+        "key": "C",
+        "text": "５金冠的淘宝店可以免费领取３１个子账号"
+      },
+      {
+        "key": "D",
+        "text": "天猫红冠卖家可以免费领取３１个子账号"
+      }
+    ],
+    "answer": [
+      "A",
+      "B"
+    ],
+    "explanation": "原卷标准答案：A、B。"
+  },
+  {
+    "id": "nm-multi-23",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，属于网店售前客服的工作内容的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "订单处理"
+      },
+      {
+        "key": "B",
+        "text": "介绍商品"
+      },
+      {
+        "key": "C",
+        "text": "与买家沟通"
+      },
+      {
+        "key": "D",
+        "text": "进店问候"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：B、C、D。"
+  },
+  {
+    "id": "nm-multi-24",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，关于电子商务与物流的关系的说法正确的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "电子商务与物流之间相互影响，相互促进"
+      },
+      {
+        "key": "B",
+        "text": "电子商务推动物流产业加速发展"
+      },
+      {
+        "key": "C",
+        "text": "电商物流是伴随电子商务的发展而衍生的产业"
+      },
+      {
+        "key": "D",
+        "text": "物流是电子商务的重要组成部分"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、D。"
+  },
+  {
+    "id": "nm-multi-25",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，关于我国国内电子商务物流发展现状的说法正确的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "信息技术广泛应用"
+      },
+      {
+        "key": "B",
+        "text": "跨境电商物流快速发展"
+      },
+      {
+        "key": "C",
+        "text": "农村电商物流成为新热点"
+      },
+      {
+        "key": "D",
+        "text": "发展规模不断扩大"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、C、D。"
+  },
+  {
+    "id": "nm-multi-26",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，关于我国国内电子商务物流发展面临问题的说法正确的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "快递成本不断增加，利润压缩"
+      },
+      {
+        "key": "B",
+        "text": "电商物流发展不平衡影响电子商务业务开展"
+      },
+      {
+        "key": "C",
+        "text": "物流企业竞争激烈，影响行业健康发展"
+      },
+      {
+        "key": "D",
+        "text": "最后一公里落地难导致网络难以全面铺开"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：B、C、D。"
+  },
+  {
+    "id": "nm-multi-27",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，属于目前常见的网店模式的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "京东物流"
+      },
+      {
+        "key": "B",
+        "text": "菜鸟联盟"
+      },
+      {
+        "key": "C",
+        "text": "邮政快递"
+      },
+      {
+        "key": "D",
+        "text": "德邦快递"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、C、D。 注：原卷指常见网店物流/快递模式",
+    "warning": "原卷勘误：题干漏字「常见的网店模式」，实指常见网店物流/快递模式，答案 A、C、D。"
+  },
+  {
+    "id": "nm-multi-28",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，属于影响网店物流模式选择的因素有（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "网店与快递网点距离"
+      },
+      {
+        "key": "B",
+        "text": "发货速度"
+      },
+      {
+        "key": "C",
+        "text": "快递价格"
+      },
+      {
+        "key": "D",
+        "text": "快递安全"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：B、C、D。"
+  },
+  {
+    "id": "nm-multi-29",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，属于仓储管理人员货物维护工作的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "货物丢失"
+      },
+      {
+        "key": "B",
+        "text": "货物滞留"
+      },
+      {
+        "key": "C",
+        "text": "货物破损"
+      },
+      {
+        "key": "D",
+        "text": "订单跟踪"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "原卷标准答案：A、B、C。"
+  },
+  {
+    "id": "nm-multi-30",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，属于网店仓储体系组成部分的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "包装区"
+      },
+      {
+        "key": "B",
+        "text": "货物滞留"
+      },
+      {
+        "key": "C",
+        "text": "发货区"
+      },
+      {
+        "key": "D",
+        "text": "存储区"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "原卷标准答案：B、C、D。 注：原卷标准答案为 B,C,D（其中 B「货物滞留」逻辑上并非分区，机考/原卷判分请留意此坑）",
+    "warning": "原卷勘误（高危坑点）：问仓储体系组成部分，原卷标准答案为 B、C、D（其中 B「货物滞留」逻辑上并非分区，正常应为 A 包装区）。机考若按原卷判分请留意。"
+  },
+  {
+    "id": "nm-multi-31",
+    "subject": "new_media",
+    "chapter": "多选题（31 题）",
+    "type": "multi",
+    "typeLabel": "多选题",
+    "stem": "下列选项中，属于网店仓储部门人员组织的是（）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "仓库主管"
+      },
+      {
+        "key": "B",
+        "text": "仓库管理员"
+      },
+      {
+        "key": "C",
+        "text": "拣货专员"
+      },
+      {
+        "key": "D",
+        "text": "发货专员"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "原卷标准答案：A、B、D。"
+  },
+  {
+    "id": "nm-judge-1",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "2017年上半年国内B2C网络零售市场份额占比中，天猫商城仍旧占据最大份额。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-2",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "淘宝网为淘宝会员打造了非常全面和完善的网上交易平台，包括【PC端】和【无线端】两个端口。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-3",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "集市店俗称淘宝C店，C店是淘宝网中主体经营模式，所收费用较少，门槛较低。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-4",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "专营店可以经营两个及以上他人品牌。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-5",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "淘宝PC端首页的天猫活动区，是专业对天猫商家推出天猫主题营销活动，商家一旦入选能够获得较高 的流量。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-6",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "广义的电子商务概念指的是利用互联网从事的商务或活动，将电子工具的内容锁定在了互联网这种表 现媒介和形式上。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-7",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "资金流主要是指资金的转移过程，包括付款、转帐、兑换等过程。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-8",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "电子商务仅是指因特网环境下企业利用商务网站，从事产品销售的经营活动。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-9",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "网上开店是一种典型的狭义电子商务模式。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。",
+    "warning": "原卷重复题提示：本题与判断第 30 题完全相同，均为「对」。"
+  },
+  {
+    "id": "nm-judge-10",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "电子商务所具有的开放性和全球性特点能为中小企业创造更多的贸易机会。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-11",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "电子商务可以不受时间和空间的限制。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-12",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "虽然电子商务重新定义了传统的商业流通模式，但不能使生产者直接面对消费者。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-13",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "电子商务的发展为大众创业、万众创新提供了新的空间与舞台。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-14",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "B2C电子商务一般以【网络零售】为主，主要借助与互联网开展【在线销售】活动。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-15",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "O2O是指将线下的商务活动与互联网结合，让互联网成为线下交易的平台。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-16",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "网络零售与传统零售相比具有口碑优势。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-17",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "网络零售优势多于传统零售，所以可以完全取代传统零售的方式。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-18",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "避开竞争对手的市场定位策略市场风险较小，成功率较高。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-19",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "用户人群定位是店铺定位的基础，直接影响着店铺产品款式、风格、价格以及商品描述等。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-20",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "店铺在批发网站进货时，只需对“货描相符”、“响应速度”、“发货速度”、“回头率”四方面进 行考察即可。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-21",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "批发市场也是常见的进货渠道，但有些批发商供货不稳定，对于店铺销售影响较大。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-22",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "从厂家进货可以节省进货成本，且货源和产品质量能得到保证。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-23",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "外贸尾单是指厂家在生产外贸订单时剩余的库存商品。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-24",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "引流款就是网店的主推产品，也是整个店铺最主要的利润来源。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-25",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "通常活动款在整个店铺中的占比为10%。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-26",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "形象款的选择，应该是一些高品质、高客单价的极小众产品。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-27",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "一个实名身份证只能注册一家淘宝店铺。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-28",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "淘宝会员名注册成功后可以修改，可以选择一些容易记忆的名称。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-29",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "在淘宝网开设店铺，必须要进行支付宝账户的实名认证。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-30",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "网上开店是一种典型的狭义电子商务模式。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。",
+    "warning": "原卷重复题提示：本题与判断第 9 题完全相同，均为「对」。"
+  },
+  {
+    "id": "nm-judge-31",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "在注册天猫店铺时，如申请经营专营店，需至少提交2个品牌。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-32",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "天猫店铺开通后，商家需要在10天内完成锁定/缴纳保证金操作。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-33",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "注册天猫店铺使用的支付宝账户不可以与任何淘宝账号绑定。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-34",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "淘宝助理是一款免费客户端工具软件，通过它可以快速完成很多商品的管理操作。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-35",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "淘宝助理可以批量下载和编辑商品。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-36",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "商家在淘宝商城发布的商品数量必须有现货库存。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-37",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "店铺装修中，根据目标人群的审美观确定店铺装修风格即可。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-38",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "任何店铺使用旺铺智能版都需要支付每个月99元的费用。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-39",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "旺铺基础版无法设置背景色，两边一般都是白色。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-40",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "旺铺基础版装修布局多为190px和750px两栏布局。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-41",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "新店刚创建时，店铺装修后台的默认模板为基础版，可以免费使用。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-42",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "只要是淘宝旺铺都可以直接在左侧栏添加自定义页面。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-43",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "旺铺的自定义页面最多只能有6个。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-44",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "一钻以下的店铺可以免费使用智能版。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-45",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "淘宝店铺装修时的店招高的一般为100个像素。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-46",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "装修淘宝店铺主要是对PC端进行装修，无线端页面只需进行简单装修。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-47",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "淘宝店招的图片大小不能超过100KB。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-48",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "对淘宝店铺进行装修时，店招图片的默认尺寸为1920px×150px。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-49",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "店铺招牌是在“店铺装修”中设置的。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-50",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "图片轮播主要用于宣传和展示店铺促销活动和主推宝贝，对于提升店铺流量和促成交易有重要影响。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-51",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "在页尾模块放置“店铺产品活动模块”，可以增加店铺活动曝光量，方便顾客直接到达活动区选购商 品。（）",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-52",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "如今的手机淘宝，承载着店铺主要流量来源，装修好无线端店铺首页同样非常重要。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-53",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "无线端店铺招牌与PC端店招展示信息相同。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-54",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "微淘是宣传店铺的品牌文化、发布促销活动、管理新老客户、定向推送优秀内容的平台。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-55",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "网店客服售后服务的内容非常多，主要包括退换货处理、中差评处理以及物流跟踪等。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-56",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "通过对网店客服的销售量进行统计考核，可以了解网店客服的工作业绩。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-57",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "身为一名网店客服，应当具备一定的计算机技能，例如熟练操作office办公软件。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-58",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "新创建的子账号，需要用主账号为子账号开通相应权限之后才可以使用。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-59",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "当买家付款成功之后，交易状态为“买家已付款”，此时客服应及时联系快递人员揽件发货。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-60",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "如果买家退货原因与店铺无关，客服决不能接受买家退货。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-61",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "客户关系管理也是网店客服工作的内容。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-62",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "网店客服绩效考核只是手段，并不是目的，绩效反馈才是绩效管理的关键部分。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-63",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "对于售前客服绩效考核的指标是销售额完成量、咨询转化率以及及时处理买家问题等。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-64",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "对于售中客服绩效考核的指标是整理好分析交易过程，协助发货以及及时回复买家问题。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-65",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "网店客服在核对订单信息时如果发现用户信息订单信息有误需要及时联系买家，跟买家说明情况，减 少不必要误会。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-66",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "农村电商物流整体网点分布比较分散，服务设施陈旧，一定程度上制约了电商物流的发展。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-67",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "中西部地区电商物流发展缓慢是因为中西部地区的电商企业较少，无法为其提供良好的发展环境。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-68",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "对于体积较大、重量高的货物，使用快递发货比较方便。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-69",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "影响网店物流选择的主要因素包括价格和发货速度。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-70",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "为了保证商品完好无损的送达客户手中，卖家在选择快递服务时，可以为商品购买保险。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-71",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "快递价格与商品成本息息相关，为了降低成本，卖家应当选择价格低的快递公司。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-72",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "物流作为电子商务交易中重要的环节，物流服务的好坏直接影响着商品交易结果。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-73",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "发货就是将卖家将买家购买的商品通过快递发送给买家。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-74",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "网店仓库就是个放货的地方，仓储管理就是存货和发货。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-judge-75",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "对于网店仓库，收货区和发货区都应该安排一台有扫描枪的电脑，扫描商品入库和出库。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "T"
+    ],
+    "explanation": "原卷标准答案：正确。"
+  },
+  {
+    "id": "nm-judge-76",
+    "subject": "new_media",
+    "chapter": "判断题（76 题）",
+    "type": "judge",
+    "typeLabel": "判断题",
+    "stem": "审单员主要工作是根据订单信息，负责对来往货物的检查验收，确认产品名称、数量正确无误后入 库。",
+    "options": [
+      {
+        "key": "T",
+        "text": "正确"
+      },
+      {
+        "key": "F",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "F"
+    ],
+    "explanation": "原卷标准答案：错误。"
+  },
+  {
+    "id": "nm-fill-1",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "淘宝网由阿里巴巴集团创立，是亚太地区较大的（ ____ ）平台。",
+    "blanks": [
+      "网络零售"
+    ],
+    "answerText": "网络零售",
+    "explanation": "标准答案：网络零售。"
+  },
+  {
+    "id": "nm-fill-2",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "按照商家经营性质、收费标准、入驻标准的不同，可将淘宝网划分为（ ____ ）和（ ____ ）。",
+    "blanks": [
+      "商城店铺",
+      "集市店铺"
+    ],
+    "answerText": "商城店铺 / 集市店铺",
+    "explanation": "标准答案：商城店铺；集市店铺。"
+  },
+  {
+    "id": "nm-fill-3",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "天猫店铺类型主要有（ ____ ）、（ ____ ）、（ ____ ）三种。",
+    "blanks": [
+      "旗舰店",
+      "专卖店",
+      "专营店"
+    ],
+    "answerText": "旗舰店 / 专卖店 / 专营店",
+    "explanation": "标准答案：旗舰店；专卖店；专营店。"
+  },
+  {
+    "id": "nm-fill-4",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "（ ____ ）是商家以自有品牌（商标为R或TM状态），或由权利人独占性授权，入驻天猫商城开设的店铺。",
+    "blanks": [
+      "旗舰店"
+    ],
+    "answerText": "旗舰店",
+    "explanation": "标准答案：旗舰店。"
+  },
+  {
+    "id": "nm-fill-5",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "（ ____ ）是商家持他人品牌（商标为R或TM状态）授权文件在天猫商城开设的店铺。",
+    "blanks": [
+      "专卖店"
+    ],
+    "answerText": "专卖店",
+    "explanation": "标准答案：专卖店。"
+  },
+  {
+    "id": "nm-fill-6",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "（ ____ ）指同一天猫经营大类下经营两个及以上品牌的店铺。",
+    "blanks": [
+      "专营店"
+    ],
+    "answerText": "专营店",
+    "explanation": "标准答案：专营店。"
+  },
+  {
+    "id": "nm-fill-7",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "集市店分为（ ____ ）和（ ____ ）。",
+    "blanks": [
+      "个人店铺",
+      "企业店铺"
+    ],
+    "answerText": "个人店铺 / 企业店铺",
+    "explanation": "标准答案：个人店铺；企业店铺。"
+  },
+  {
+    "id": "nm-fill-8",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "淘宝无线端的有好货，通过（ ____ ）系统向买家个性化展现各类单品。",
+    "blanks": [
+      "千人千面"
+    ],
+    "answerText": "千人千面",
+    "explanation": "标准答案：千人千面。"
+  },
+  {
+    "id": "nm-fill-9",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "电子商务概念模型是对现实世界中电子商务活动的一般抽象描述，它由（ ____ ）、（ ____ ）、（ ____ ）和信息流、资金流、物资流等基本要素构成。",
+    "blanks": [
+      "EC实体",
+      "电子市场",
+      "贸易活动"
+    ],
+    "answerText": "EC实体 / 电子市场 / 贸易活动",
+    "explanation": "标准答案：EC实体；电子市场；贸易活动。"
+  },
+  {
+    "id": "nm-fill-10",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "电子商务的任何一笔交易，都包含着四中基本流，分别是（ ____ ）、（ ____ ）、（ ____ ）。",
+    "blanks": [
+      "物资流",
+      "资金流",
+      "信息流"
+    ],
+    "answerText": "物资流 / 资金流 / 信息流",
+    "explanation": "标准答案：物资流；资金流；信息流。注：原卷写「四中基本流」，实际给 3 空",
+    "warning": "原卷勘误：题干写「四中基本流」但仅给 3 空（物资流、资金流、信息流）；填空第 48 题给 4 空（信息流、商流、资金流、物流）。"
+  },
+  {
+    "id": "nm-fill-11",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "电子商务的主体是（ ____ ），（ ____ ）是手段。",
+    "blanks": [
+      "商务活动",
+      "电子信息技术"
+    ],
+    "answerText": "商务活动 / 电子信息技术",
+    "explanation": "标准答案：商务活动；电子信息技术。"
+  },
+  {
+    "id": "nm-fill-12",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "电子商务将传统的商务流程（ ____ ）、（ ____ ），以电子的方式替代了实物的方式。",
+    "blanks": [
+      "电子化",
+      "数字化"
+    ],
+    "answerText": "电子化 / 数字化",
+    "explanation": "标准答案：电子化；数字化。"
+  },
+  {
+    "id": "nm-fill-13",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "（ ____ ）是指企业（包括商家）与企业之间的一种电子商务模式。",
+    "blanks": [
+      "B2B"
+    ],
+    "answerText": "B2B",
+    "explanation": "标准答案：B2B。"
+  },
+  {
+    "id": "nm-fill-14",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "B2C是（ ____ ）与（ ____ ）之间的一种电子商务模式。",
+    "blanks": [
+      "企业",
+      "消费者"
+    ],
+    "answerText": "企业 / 消费者",
+    "explanation": "标准答案：企业；消费者。"
+  },
+  {
+    "id": "nm-fill-15",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "（ ____ ）是个人与个人之间的一种电子商务交易模式。",
+    "blanks": [
+      "C2C"
+    ],
+    "answerText": "C2C",
+    "explanation": "标准答案：C2C。"
+  },
+  {
+    "id": "nm-fill-16",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网络零售包括两种类型，一种是新兴的（ ____ ），另一种是传统（ ____ ）转到线上模式",
+    "blanks": [
+      "网上商店",
+      "商店"
+    ],
+    "answerText": "网上商店 / 商店",
+    "explanation": "标准答案：网上商店；商店。"
+  },
+  {
+    "id": "nm-fill-17",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网络零售是指交易双方以互联网为媒介进行的商品交易活动，这些产品包括（ ____ ）和（ ____ ），即商品与服务。",
+    "blanks": [
+      "有形商品",
+      "无形商品"
+    ],
+    "answerText": "有形商品 / 无形商品",
+    "explanation": "标准答案：有形商品；无形商品。"
+  },
+  {
+    "id": "nm-fill-18",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "通常一个店铺中的产品可以划分为（ ____ ）、（ ____ ）、（ ____ ）、（ ____ ）四中类型。",
+    "blanks": [
+      "引流款",
+      "利润款",
+      "活动款",
+      "形象款"
+    ],
+    "answerText": "引流款 / 利润款 / 活动款 / 形象款",
+    "explanation": "标准答案：引流款；利润款；活动款；形象款。"
+  },
+  {
+    "id": "nm-fill-19",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "淘宝集市店分为（ ____ ）和（ ____ ）两种。",
+    "blanks": [
+      "个人店铺",
+      "企业店铺"
+    ],
+    "answerText": "个人店铺 / 企业店铺",
+    "explanation": "标准答案：个人店铺；企业店铺。"
+  },
+  {
+    "id": "nm-fill-20",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "注册天猫店铺时，审核阶段包括（ ____ ）、资质审核初审及资质审核复审三次审核。",
+    "blanks": [
+      "品牌评估"
+    ],
+    "answerText": "品牌评估",
+    "explanation": "标准答案：品牌评估。"
+  },
+  {
+    "id": "nm-fill-21",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "天猫店铺开通后，商家需要在（ ____ ）天内完成锁定/缴纳保证金操作，如未能按时完成，此次申请将失效。",
+    "blanks": [
+      "15"
+    ],
+    "answerText": "15",
+    "explanation": "标准答案：15。"
+  },
+  {
+    "id": "nm-fill-22",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "品牌旗舰店是指的商家以（ ____ ）（商标为R或TM状态），或由权利人独占性授权，入驻天猫开设的店铺。",
+    "blanks": [
+      "自有品牌"
+    ],
+    "answerText": "自有品牌",
+    "explanation": "标准答案：自有品牌。"
+  },
+  {
+    "id": "nm-fill-23",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "刚开通淘宝店铺时，可以上传（ ____ ）个宝贝。",
+    "blanks": [
+      "100"
+    ],
+    "answerText": "100",
+    "explanation": "标准答案：100。"
+  },
+  {
+    "id": "nm-fill-24",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "淘宝旺铺分为（ ____ ）、（ ____ ）、（ ____ ）三个版本。",
+    "blanks": [
+      "基础版",
+      "专业版",
+      "智能版"
+    ],
+    "answerText": "基础版 / 专业版 / 智能版",
+    "explanation": "标准答案：基础版；专业版；智能版。"
+  },
+  {
+    "id": "nm-fill-25",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "淘宝旺铺基本版免费，专业版（ ____ ）以下店家免费，其他付费使用。",
+    "blanks": [
+      "一钻"
+    ],
+    "answerText": "一钻",
+    "explanation": "标准答案：一钻。"
+  },
+  {
+    "id": "nm-fill-26",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "旺铺专业版模板结构多为（ ____ ）通栏布局，拥有图片轮播和背景图，能够实现全屏效果。",
+    "blanks": [
+      "950px"
+    ],
+    "answerText": "950px",
+    "explanation": "标准答案：950px。"
+  },
+  {
+    "id": "nm-fill-27",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "淘宝支持的店招图片格式为（ ____ ）、（ ____ ）、（ ____ ）。",
+    "blanks": [
+      "GIF",
+      "JPG",
+      "PNG"
+    ],
+    "answerText": "GIF / JPG / PNG",
+    "explanation": "标准答案：GIF；JPG；PNG。"
+  },
+  {
+    "id": "nm-fill-28",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "一般来说，自定义店招尺寸为（ ____ ）或1920px×150px。",
+    "blanks": [
+      "1920px×120px"
+    ],
+    "answerText": "1920px×120px",
+    "explanation": "标准答案：1920px×120px。"
+  },
+  {
+    "id": "nm-fill-29",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "店铺首页导航装修主要包括设置（ ____ ）和设置（ ____ ）两部分。",
+    "blanks": [
+      "导航条",
+      "分类导航按钮"
+    ],
+    "answerText": "导航条 / 分类导航按钮",
+    "explanation": "标准答案：导航条；分类导航按钮。"
+  },
+  {
+    "id": "nm-fill-30",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "图片轮播模块有（ ____ ）和（ ____ ）两种样式。",
+    "blanks": [
+      "常规轮播",
+      "全屏轮播"
+    ],
+    "answerText": "常规轮播 / 全屏轮播",
+    "explanation": "标准答案：常规轮播；全屏轮播。"
+  },
+  {
+    "id": "nm-fill-31",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网店客服的工作内容非常多，主要包括（ ____ ）、（ ____ ）、（ ____ ）、销售统计等。",
+    "blanks": [
+      "销售接待",
+      "订单处理",
+      "售后服务"
+    ],
+    "answerText": "销售接待 / 订单处理 / 售后服务",
+    "explanation": "标准答案：销售接待；订单处理；售后服务。"
+  },
+  {
+    "id": "nm-fill-32",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网店客服的工作意义主要表现在（ ____ ）、（ ____ ）、（ ____ ）等。",
+    "blanks": [
+      "提高转化率",
+      "维系老顾客",
+      "塑造店铺形象"
+    ],
+    "answerText": "提高转化率 / 维系老顾客 / 塑造店铺形象",
+    "explanation": "标准答案：提高转化率；维系老顾客；塑造店铺形象。"
+  },
+  {
+    "id": "nm-fill-33",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "要想成为一名合格的网店客服，需要掌握的技能和知识包括（ ____ ）、（ ____ ）、（ ____ ）、（ ____ ）、物流快递以及在线工具的使用等。",
+    "blanks": [
+      "基本素质",
+      "产品知识",
+      "店铺活动",
+      "支付流程和规则"
+    ],
+    "answerText": "基本素质 / 产品知识 / 店铺活动 / 支付流程和规则",
+    "explanation": "标准答案：基本素质；产品知识；店铺活动；支付流程和规则。"
+  },
+  {
+    "id": "nm-fill-34",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网店客服需要掌握店铺的（ ____ ）、（ ____ ）、（ ____ ）等相关信息。",
+    "blanks": [
+      "活动类型",
+      "活动条件",
+      "活动话术"
+    ],
+    "answerText": "活动类型 / 活动条件 / 活动话术",
+    "explanation": "标准答案：活动类型；活动条件；活动话术。"
+  },
+  {
+    "id": "nm-fill-35",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "客服首次登录千牛工作台时，需要设置账号基本信息。设置用户头像时通常将（ ____ ）设为头像，传递企业品牌形象。",
+    "blanks": [
+      "店铺logo"
+    ],
+    "answerText": "店铺logo",
+    "explanation": "标准答案：店铺logo。"
+  },
+  {
+    "id": "nm-fill-36",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "客服账号快捷回复设置包括（ ____ ）、（ ____ ）、（ ____ ）等几方面。",
+    "blanks": [
+      "自动回复设置",
+      "快捷短语",
+      "机器人回复"
+    ],
+    "answerText": "自动回复设置 / 快捷短语 / 机器人回复",
+    "explanation": "标准答案：自动回复设置；快捷短语；机器人回复。"
+  },
+  {
+    "id": "nm-fill-37",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "千牛软件的功能虽然非常丰富，但对于网店客服来说，应用最多的是（ ____ ）。",
+    "blanks": [
+      "千牛接待中心"
+    ],
+    "answerText": "千牛接待中心",
+    "explanation": "标准答案：千牛接待中心。"
+  },
+  {
+    "id": "nm-fill-38",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "等待买家付款时，客服需要执行的操作是（ ____ ）、（ ____ ）或（ ____ ）。",
+    "blanks": [
+      "等待买家付款",
+      "修改价格",
+      "关闭交易"
+    ],
+    "answerText": "等待买家付款 / 修改价格 / 关闭交易",
+    "explanation": "标准答案：等待买家付款；修改价格；关闭交易。"
+  },
+  {
+    "id": "nm-fill-39",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网店客服针对客户关系管理方面做的主要工作包括（ ____ ）、（ ____ ）、（ ____ ）等几方面。",
+    "blanks": [
+      "收集客户数据",
+      "设置会员等级",
+      "会员分析"
+    ],
+    "answerText": "收集客户数据 / 设置会员等级 / 会员分析",
+    "explanation": "标准答案：收集客户数据；设置会员等级；会员分析。"
+  },
+  {
+    "id": "nm-fill-40",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网店客户关系管理主要在店铺后台（ ____ ）进行管理。",
+    "blanks": [
+      "客户运营平台"
+    ],
+    "answerText": "客户运营平台",
+    "explanation": "标准答案：客户运营平台。"
+  },
+  {
+    "id": "nm-fill-41",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网店客服绩效管理的基本原则包括（ ____ ）、（ ____ ）、（ ____ ）。",
+    "blanks": [
+      "一致性原则",
+      "公开透明原则",
+      "沟通原则"
+    ],
+    "answerText": "一致性原则 / 公开透明原则 / 沟通原则",
+    "explanation": "标准答案：一致性原则；公开透明原则；沟通原则。"
+  },
+  {
+    "id": "nm-fill-42",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "简单而言，网店客服绩效考核内容主要包括（ ____ ）、（ ____ ）以及（ ____ ）几方面。",
+    "blanks": [
+      "工作业绩",
+      "工作能力",
+      "工作态度"
+    ],
+    "answerText": "工作业绩 / 工作能力 / 工作态度",
+    "explanation": "标准答案：工作业绩；工作能力；工作态度。"
+  },
+  {
+    "id": "nm-fill-43",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "一般来说，网店客服的工作流程可以分为（ ____ ）、（ ____ ）、（ ____ ）几方面。",
+    "blanks": [
+      "售前客服",
+      "售中客服",
+      "售后客服"
+    ],
+    "answerText": "售前客服 / 售中客服 / 售后客服",
+    "explanation": "标准答案：售前客服；售中客服；售后客服。"
+  },
+  {
+    "id": "nm-fill-44",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "从买家进店到付款的整个流程都属于售前客服的范畴，包括（ ____ ）、（ ____ ）、（ ____ ）等内容。",
+    "blanks": [
+      "进店问候",
+      "介绍商品",
+      "与买家沟通"
+    ],
+    "answerText": "进店问候 / 介绍商品 / 与买家沟通",
+    "explanation": "标准答案：进店问候；介绍商品；与买家沟通。"
+  },
+  {
+    "id": "nm-fill-45",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网店客服售中服务的内容主要包括（ ____ ）、（ ____ ）、（ ____ ）。",
+    "blanks": [
+      "订单处理",
+      "物流配送",
+      "订单跟踪"
+    ],
+    "answerText": "订单处理 / 物流配送 / 订单跟踪",
+    "explanation": "标准答案：订单处理；物流配送；订单跟踪。"
+  },
+  {
+    "id": "nm-fill-46",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网店客服售后服务的内容非常多，主要包括（ ____ ）、（ ____ ）等。",
+    "blanks": [
+      "退换货处理",
+      "中差评处理"
+    ],
+    "answerText": "退换货处理 / 中差评处理",
+    "explanation": "标准答案：退换货处理；中差评处理。"
+  },
+  {
+    "id": "nm-fill-47",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "电子商务物流又称（ ____ ），是按照买卖双方的需要设置物流中转站，对商品进行（ ____ ）、（ ____ ）、（ ____ ）、（ ____ ）及（ ____ ）等相关的物流管理体系。",
+    "blanks": [
+      "电商物流",
+      "保管",
+      "配送",
+      "发货",
+      "退货",
+      "信息服务"
+    ],
+    "answerText": "电商物流 / 保管 / 配送 / 发货 / 退货 / 信息服务",
+    "explanation": "标准答案：电商物流；保管；配送；发货；退货；信息服务。"
+  },
+  {
+    "id": "nm-fill-48",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "电子商务中的任何一笔交易都包含着几种基本的“流”，即（ ____ ）、（ ____ ）、（ ____ ）、（ ____ ）。",
+    "blanks": [
+      "信息流",
+      "商流",
+      "资金流",
+      "物流"
+    ],
+    "answerText": "信息流 / 商流 / 资金流 / 物流",
+    "explanation": "标准答案：信息流；商流；资金流；物流。"
+  },
+  {
+    "id": "nm-fill-49",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "目前的网店物流模式主要有４种，分别是（ ____ ）、（ ____ ）、（ ____ ）、（ ____ ）",
+    "blanks": [
+      "ＥＭＳ快递模式",
+      "网站自建物流模式",
+      "快递模式",
+      "物流托运模式"
+    ],
+    "answerText": "ＥＭＳ快递模式 / 网站自建物流模式 / 快递模式 / 物流托运模式",
+    "explanation": "标准答案：ＥＭＳ快递模式；网站自建物流模式；快递模式；物流托运模式。"
+  },
+  {
+    "id": "nm-fill-50",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "影响网店物流选择的主要因素包括（ ____ ）、（ ____ ）、（ ____ ）、（ ____ ）几方面。",
+    "blanks": [
+      "快递价格",
+      "发货速度",
+      "服务质量",
+      "快递安全"
+    ],
+    "answerText": "快递价格 / 发货速度 / 服务质量 / 快递安全",
+    "explanation": "标准答案：快递价格；发货速度；服务质量；快递安全。"
+  },
+  {
+    "id": "nm-fill-51",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "淘宝网店的物流信息在卖家中心（ ____ ）模块进行设置，主要包括（ ____ ）、（ ____ ）、（ ____ ）等内容。",
+    "blanks": [
+      "物流管理",
+      "发货",
+      "物流工具",
+      "物流服务"
+    ],
+    "answerText": "物流管理 / 发货 / 物流工具 / 物流服务",
+    "explanation": "标准答案：物流管理；发货；物流工具；物流服务。"
+  },
+  {
+    "id": "nm-fill-52",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "淘宝网店物流工具是指卖家对（ ____ ）、（ ____ ）、（ ____ ）进行设置。",
+    "blanks": [
+      "物流服务商",
+      "运费模板",
+      "地址库"
+    ],
+    "answerText": "物流服务商 / 运费模板 / 地址库",
+    "explanation": "标准答案：物流服务商；运费模板；地址库。"
+  },
+  {
+    "id": "nm-fill-53",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "简单来说，仓储管理的内容主要包括（ ____ ）、（ ____ ）、（ ____ ）、（ ____ ）以及（ ____ ）等一系列管理工作。",
+    "blanks": [
+      "商品入库",
+      "商品包装",
+      "出库管理",
+      "物流跟踪",
+      "货物维护"
+    ],
+    "answerText": "商品入库 / 商品包装 / 出库管理 / 物流跟踪 / 货物维护",
+    "explanation": "标准答案：商品入库；商品包装；出库管理；物流跟踪；货物维护。"
+  },
+  {
+    "id": "nm-fill-54",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "货物在运输过程中，可能出现的问题有（ ____ ）、（ ____ ）、（ ____ ）等。",
+    "blanks": [
+      "货物丢失",
+      "货物破损",
+      "货物滞留"
+    ],
+    "answerText": "货物丢失 / 货物破损 / 货物滞留",
+    "explanation": "标准答案：货物丢失；货物破损；货物滞留。"
+  },
+  {
+    "id": "nm-fill-55",
+    "subject": "new_media",
+    "chapter": "填空题（55 题）",
+    "type": "fill",
+    "typeLabel": "填空题",
+    "stem": "网店仓储部门人员组织包括（ ____ ）、（ ____ ）、（ ____ ）、（ ____ ）等。",
+    "blanks": [
+      "仓库主管",
+      "仓库管理员",
+      "审单／发货专员",
+      "仓库管理员"
+    ],
+    "answerText": "仓库主管 / 仓库管理员 / 审单／发货专员 / 仓库管理员",
+    "explanation": "标准答案：仓库主管；仓库管理员；审单／发货专员；仓库管理员。注：原卷答案中「仓库管理员」重复两次",
+    "warning": "原卷勘误：仓储人员组织 4 空，原卷答案将「仓库管理员」重复写了两次。"
+  },
+  {
+    "id": "nm-short-1",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "电子商务有广义和狭义之分，请简述广义的电子商务概念。",
+    "answerText": "各种电子工具（初级工具 + NII/GII/Internet）+ 全球范围商务活动",
+    "rubric": [
+      {
+        "text": "各种电子工具（初级工具",
+        "score": "得分点"
+      },
+      {
+        "text": "NII/GII/Internet）",
+        "score": "得分点"
+      },
+      {
+        "text": "全球范围商务活动",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "广义的电子商务概念是指使用各种电子工具在全球范围内进行的商务活动，这些工具除了包括初级电子工具，如电报、电\n话、广播、电视、传真、计算机和计算机网络，还包括NII（国家信息基础结构——信息高速公路）、GII（全球信息基础结\n构）和Internet等现代系统。"
+  },
+  {
+    "id": "nm-short-2",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "电子商务的任何一笔交易，都包含着三种基本流，请对这三种基本流进行基础介绍。",
+    "answerText": "信息流（商品信息/单证/信誉）+ 资金流（付款/转账/兑换）+ 物资流（实体配送/数字网络传输）",
+    "rubric": [
+      {
+        "text": "信息流（商品信息/单证/信誉）",
+        "score": "得分点"
+      },
+      {
+        "text": "资金流（付款/转账/兑换）",
+        "score": "得分点"
+      },
+      {
+        "text": "物资流（实体配送/数字网络传输）",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "信息流既包括商品信息的提供、促销营销、技术支持、售后服务等内容，也包括诸如询价单、报价单、付款通知单、转帐通\n知单等商业贸易单证，还包括交易方的支付能力，支付信誉、中介信誉等；\n资金流主要是指资金的转移过程，包括付款、转帐、兑换等过程；\n物资流主要是指商品和服务的配送和传输渠道，对于大多数商品和服务来说，物流可能仍然经由传统的经销渠道；然而对有\n些商品和服务来说，可以直接以网络传输的方式进行配送，如各种电子出版物、信息咨询服务、有价信息等。"
+  },
+  {
+    "id": "nm-short-3",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "批发市场进货的优点有哪些？",
+    "answerText": "价格便宜可亲身接触；本地成本低省运储；款式丰富选择大；进货自由补货快",
+    "rubric": [
+      {
+        "text": "价格便宜可亲身接触",
+        "score": "得分点"
+      },
+      {
+        "text": "本地成本低省运储",
+        "score": "得分点"
+      },
+      {
+        "text": "款式丰富选择大",
+        "score": "得分点"
+      },
+      {
+        "text": "进货自由补货快",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "批发市场进货的优点主要有以下几点：\n（1）批发市场价格比较便宜，卖家能够亲身接触到商品；\n（2）本地货源成本低，可以节约部分运输和仓储成本；\n（2）商品款式丰富，可选择范围更大；\n（3）进货时间和进货量自由，补货时间短；"
+  },
+  {
+    "id": "nm-short-4",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "网店市场定位是开店前的重要步骤，请简要介绍网店市场定位的几个步骤。",
+    "answerText": "了解店铺优势 → 了解产品优势 → 分析竞争对手 → 结合优势，选择定位",
+    "rubric": [
+      {
+        "text": "了解店铺优势",
+        "score": "得分点"
+      },
+      {
+        "text": "了解产品优势",
+        "score": "得分点"
+      },
+      {
+        "text": "分析竞争对手",
+        "score": "得分点"
+      },
+      {
+        "text": "结合优势，选择定位",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "（1） 了解店铺优势\n寻找自己店铺拥有哪些别人没有的优势，比如店铺有价格低廉，供应稳定的货源，能够以比竞争者更低的价格销售相同质量\n的产品，或以相同的价格水平销售更高质量的产品，这就是优势；再比如，店铺客服的沟通能力强，能够很快得到顾客的信\n任，在较短的时间尽可能达成更多的交易，这也是优势；此外，还有店铺资金充足，在与供货商交易时，能够有更强的议价\n能力，这也是一种优势。\n（2） 了解产品优势\n通过市场调查和对店铺商品进行分析，确定商品的优势所在。一个商品通常是多个因素的综合反映，包括性能、结构、成\n分、包装、款式、质量、品牌、售后服务等，通过综合分析，了解自己经营商品的优势，并将其作为产品核心卖点进行重点\n推广。\n（3） 分析竞争对手\n通过浏览竞争对手的店铺、查看网上竞争者的交易现状来分析竞争者，确定他们的商品卖点、价格、销售额等，把自己的网\n店与竞争对手综合比较分析，从而发掘自己的优势所在。\n（4） 结合优势，选择定位\n综合分析各方面因素之后，可以为自己的店铺确定一个最终的市场定位了。比如，卖家有低价的进货渠道，经营的商品知名\n度较高，消费者对该商品的购买意向明确，而竞争者普遍交易量小，这种情况下，卖家便可以把自己的网店定位为品牌折扣\n店。"
+  },
+  {
+    "id": "nm-short-5",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "常见的网店市场定位策略有哪些？",
+    "answerText": "迎头定位（高风险高回报）；避开竞争对手（低风险适合新手）；卖不掉的商品二次定位",
+    "rubric": [
+      {
+        "text": "迎头定位（高风险高回报）",
+        "score": "得分点"
+      },
+      {
+        "text": "避开竞争对手（低风险适合新手）",
+        "score": "得分点"
+      },
+      {
+        "text": "卖不掉的商品二次定位",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "（1） 与竞争对手“迎头定位”\n“迎头定位”就是企业选择靠近于市场现有强者企业产品的附近或与其重合的市场位置，与强者企业采用大体相同的营销策\n略，与其争夺同一个市场。有时候，与竞争对象迎头定位的方式是一种危险战术，很容易导致失败，但不少卖家认为，这是\n一种更能激励自己奋发上进的定位策略。虽然有风险，但一旦成功就会取得巨大的市场优势，产生高额利润和知名度。新手\n卖家如果要实行迎头定位，必须知己知彼，尤其要清楚自己的实力。如果选择的对手实力很强，那么在竞争中不一定非要压\n垮对手，能够与其平分秋色已经就是很大的成功了。\n（2） 避开竞争对手\n这是一种避开强有力的竞争对手的市场定位策略，卖家采用这种避开强有力竞争对手的策略，其好处是能够迅速在市场上站\n稳脚跟，并能在目标顾客群心目中快速树立起自己网店的形象。由于这种定位方式市场风险比较小，成功率较高，所以大多\n数新手卖家都会采用这种竞争策略。\n（3） 卖不掉的商品可以二次定位\n通常来说，这种策略是对销路少、市场反应差的商品进行二次定位，旨在摆脱困境，重新获得增长与活力。困境的产生可能\n是决策失误引起的，也可能是竞争对手反击或出现新的竞争对手造成的，还有可能是因为商品意外地扩大了销售范围而引起\n的。例如，目标市场为青年人的某款服装却在中老年顾客中流行，这时就需要重新定位。"
+  },
+  {
+    "id": "nm-short-6",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "在阿里巴巴进货时需要考虑哪些因素？",
+    "answerText": "店铺维度（货描/响应/发货/回头率，排押金与高起批）+ 单品维度（成本价/详情页/客服响应≤10分钟）+ 资质/诚信通/少量试订",
+    "rubric": [
+      {
+        "text": "店铺维度（货描/响应/发货/回头率，排押金与高起批）",
+        "score": "得分点"
+      },
+      {
+        "text": "单品维度（成本价/详情页/客服响应≤10分钟）",
+        "score": "得分点"
+      },
+      {
+        "text": "资质/诚信通/少量试订",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "1、店铺维度\n店铺维度主要从“货描相符”、“响应速度”、“发货速度”、“回头率”四方面进行考察，如该店铺的前三项数据均显示\n绿色（表示下降）且回头率较低，这样的店铺可以直接排除掉。除此之外，卖家在和厂家合作时，有些厂家会要求卖家交押\n金、首次要定货起批量较高以及不支持7天退货服务等，这类店铺也可以直接排除掉。\n2、单品维度\n单品维度主要看产品的成本价以及详情页内容，优先选择成本价较低且详情页图片效果比较好的产品，另外成本价并不是越\n低越好，价格太低的产品质量和工艺影响店铺口碑和产品销售。初步了解之后可根据具体的产品去找客服咨询，正式咨询的\n时候就可以知道这家店铺客服的实际响应速度，如果首次响应时间超过10分钟未回复，除非产品或成本真的比较有优势，\n不然这种商家可以考虑排除掉。因为客服响应速度很慢的话，那么后续的合作也不会太顺利。\n除上述提到的两方面外，卖家在阿里巴巴批发网站寻找货源时，还需要注意以下几点。\n（1）查看供货商的资质、联系方式、厂家信息等；\n（2）查看供货商的“诚信通”年份，诚信指数高的商家信任度更高；\n（3）查看商品的图片、销售量及评价，可尝试少量订货，了解其供货速度。"
+  },
+  {
+    "id": "nm-short-7",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简述一下品牌旗舰店的相关资质要求。",
+    "answerText": "① 1个自有品牌；② 多个自有品牌归同一实控人；③ 卖场型品牌所有者（②③仅限邀约）",
+    "rubric": [
+      {
+        "text": "① 1个自有品牌",
+        "score": "得分点"
+      },
+      {
+        "text": "② 多个自有品牌归同一实控人",
+        "score": "得分点"
+      },
+      {
+        "text": "③ 卖场型品牌所有者（②③仅限邀约）",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "旗舰店有以下三种情景：\n1、经营一个自有品牌商品的旗舰店；\n2、经营多个自有品牌商品且各品牌归同一实际控制人。\n3、卖场型品牌所有者开设的旗舰店；其中2、3两种类型旗舰店（仅限天猫主动邀请入驻）。"
+  },
+  {
+    "id": "nm-short-8",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简述一下品牌专卖店的资质要求。",
+    "answerText": "① 1个授权品牌；② 多个授权品牌归同一实控人",
+    "rubric": [
+      {
+        "text": "① 1个授权品牌",
+        "score": "得分点"
+      },
+      {
+        "text": "② 多个授权品牌归同一实控人",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "专卖店有以下几种情形：\n1、经营一个授权销售品牌商品的专卖店；\n2、经营多个授权销售品牌的商品且各品牌归同一实际控制人的专卖店；"
+  },
+  {
+    "id": "nm-short-9",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "网店店招的作用有哪些？",
+    "answerText": "以图形传达信息、集中体现网店特色与内涵；突出店名、装饰店铺、加深印象促交易店招的基本功能是以图形传达信息，也是淘宝网店特色和内涵的集中体现。它的功能不只是突出显示店名、装饰店铺这么简",
+    "rubric": [
+      {
+        "text": "以图形传达信息、集中体现网店特色与内涵",
+        "score": "得分点"
+      },
+      {
+        "text": "突出店名、装饰店铺、加深印象促交易店招的基本功能是以图形传达信息，也是淘宝网店特色和内涵的集中体现。它的功能不只是突出显示店名、装饰店铺这么简",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "单，一个好的店标图片可以让消费者在流量淘宝网时体会店主的良苦用心，同时还会对淘宝网产生比较深刻的印象，从而增\n加交易的可能性。"
+  },
+  {
+    "id": "nm-short-10",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "淘宝店铺装修并不是随心所欲，需要循序一定的规则，请简要概述店招装修的规则。",
+    "answerText": "格式 GIF/JPG/PNG；默认 950px×120px、自定义全屏 1920px×150px；大小 ≤100KB",
+    "rubric": [
+      {
+        "text": "格式 GIF/JPG/PNG",
+        "score": "得分点"
+      },
+      {
+        "text": "默认 950px×120px、自定义全屏 1920px×150px",
+        "score": "得分点"
+      },
+      {
+        "text": "大小 ≤100KB",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "（1）淘宝支持的店招图片格式为GIF、JPG、PNG。\n（2）店招图片的默认尺寸为950px×120px，大于该尺寸的部分将被裁减掉。自定义尺寸可以制作成全屏通栏的尺寸，即\n1920px×150px。\n（3）淘宝店招的图片大小不能超过100KB。"
+  },
+  {
+    "id": "nm-short-11",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下网店客服工作有哪些意义？",
+    "answerText": "提高转化率（解疑促下单）；维系老顾客（促收藏复购）；塑造店铺形象（如三只松鼠）",
+    "rubric": [
+      {
+        "text": "提高转化率（解疑促下单）",
+        "score": "得分点"
+      },
+      {
+        "text": "维系老顾客（促收藏复购）",
+        "score": "得分点"
+      },
+      {
+        "text": "塑造店铺形象（如三只松鼠）",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "网店客服工作的意义主要表现在以下几方面。\n１.提高转化率\n买家在网购时，可能会产生各种问题，而网店客服的工作就是及时地解决买家问题，消除买家在购物过程中的疑虑，促成买\n家下单交易，从而提升店铺商品的转化率；\n２.维系老顾客\n维系好老顾客成为网店长期占领市场的重要营销策略之一。网店客服通过与买家沟通，给买家带来高质量的购物体验，让买\n家收藏店铺，进而成为店铺会员或老顾客。\n３.塑造店铺形象\n对于网店客服来说，在树立店铺形象方面扮演了重要的角色，例如三只松鼠天猫店铺的客服，那句独有的“主人，请问你有\n什么具体问题呢？”成为店铺特有的标识。"
+  },
+  {
+    "id": "nm-short-12",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下网店客服绩效管理的工作流程？",
+    "answerText": "制定绩效计划 → 绩效监控 → 绩效考核 → 绩效反馈与改进（原卷第4点标题误写为绩效考核）",
+    "rubric": [
+      {
+        "text": "制定绩效计划",
+        "score": "得分点"
+      },
+      {
+        "text": "绩效监控",
+        "score": "得分点"
+      },
+      {
+        "text": "绩效考核",
+        "score": "得分点"
+      },
+      {
+        "text": "绩效反馈与改进（原卷第4点标题误写为绩效考核）",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "网店客服绩效管理的工作流程主要包括以下几方面：\n１.制定绩效计划\n绩效计划的制定依赖于店铺管理人员和客服人员的沟通，店铺管理人员要提供关于店铺发展目标和对客服人员的工作期望、\n工作要求、考核标准及绩效管理目的、方法等信息。\n２.绩效监控\n绩效监控实际上就是贯彻、实施绩效计划的过程，主要工作是关注客服人员的绩效信息，与客服人员就工作绩效进行持续不\n断的沟通、指导、帮助客服人员提高工作效率。\n３.绩效考核\n客服绩效考核的具体实施者，必须对绩效考核的目标、标准及被考核的客服人员有全面的了解，以便识别完成工作所必须的\n关键行为。\n４.绩效考核\n绩效考核只是手段，不是目的。网店客服绩效管理的真正目的在于了解网店客服工作真实价值，采取有效措施促进客服人员\n的工作行为朝着店铺期望方向改进。",
+    "warning": "原卷勘误：客服绩效管理流程第 4 点标题在原卷误写为「绩效考核」，实际内容为「绩效反馈与改进」。"
+  },
+  {
+    "id": "nm-short-13",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "简要介绍下网店客服售前工作内容。",
+    "answerText": "进店问候（自动回复）→ 介绍商品（专业知识+推荐搭配）→ 与买家沟通（提炼话术精准营销）",
+    "rubric": [
+      {
+        "text": "进店问候（自动回复）",
+        "score": "得分点"
+      },
+      {
+        "text": "介绍商品（专业知识",
+        "score": "得分点"
+      },
+      {
+        "text": "推荐搭配）",
+        "score": "得分点"
+      },
+      {
+        "text": "与买家沟通（提炼话术精准营销）",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "从买家进店到付款的整个流程都属于售前服务的范畴，包括进店问候、介绍商品、与买家沟通等内容。\n１.进店问候\n进店问候即网店客服主动问候进店咨询的买家。通常来说，网店客服首次与买家沟通时，一般会设置短语自动回复，不但可\n以提高旺旺的回复速度，而且不会因为买家久等而造成顾客流失。\n２.介绍商品\n客服人员必须掌握商品的专业性知识和行业相关知识，了解同类产品信息和店铺促销活动信息。此外，还需要根据买家提出\n的要求，向买家推荐店铺的产品或者推荐搭配商品等。\n３.与买家沟通\n为了提高转化率，促成买家下单。因此，网店客服需要掌握与不同类型买家打交道的沟通技巧，注意提炼自己的营销话术，\n针对不同类型的买家开展精准营销。"
+  },
+  {
+    "id": "nm-short-14",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下网店客服售中服务的工作内容。",
+    "answerText": "订单处理（核对防发错）→ 物流配送（联系揽件准确填单）→ 订单跟踪（提醒签收引导好评）",
+    "rubric": [
+      {
+        "text": "订单处理（核对防发错）",
+        "score": "得分点"
+      },
+      {
+        "text": "物流配送（联系揽件准确填单）",
+        "score": "得分点"
+      },
+      {
+        "text": "订单跟踪（提醒签收引导好评）",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "网店客服售中服务的内容主要包括订单处理、物流配送以及订单跟踪，具体介绍如下。\n1.订单处理\n订单处理主要是指对买家订单信息进行核对，确认买家填写的订单信息准确无误，以免发生发错货物或者发错地址等问题。\n2.物流配送\n物流配送即网店客服联系快递公司揽件并将商品按买家填写地址寄送给买家。需要注意的是，物流信息要填写正确和完整。\n3.订单跟踪\n货物发出之后，网店客服还应及时地跟进物流信息，提醒买家早点签收货物，并引导买家给予好评，提升宝贝排名。"
+  },
+  {
+    "id": "nm-short-15",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下网店售后客服如何处理买家退换货问题。",
+    "answerText": "退货（查原因核条件发地址）；换货（核二次销售+留物流凭证+收货重发）；折价（瑕疵协商退差价）",
+    "rubric": [
+      {
+        "text": "退货（查原因核条件发地址）",
+        "score": "得分点"
+      },
+      {
+        "text": "换货（核二次销售",
+        "score": "得分点"
+      },
+      {
+        "text": "留物流凭证",
+        "score": "得分点"
+      },
+      {
+        "text": "收货重发）",
+        "score": "得分点"
+      },
+      {
+        "text": "折价（瑕疵协商退差价）",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "通常来说，买家申请退换货时主要有退货、换货以及折价三种情况，每种情况的具体处理方式如下：\n１.退货\n当买家收到商品后，对于商品不满意时，可以申请退换货服务。申请退货时，卖家首先要了解下买家退货的原因，以及是否\n符合退货的要求，确认后再将卖家的退货地址发给用户。\n２.换货\n当买家觉得商品的尺寸、颜色等不合适时，会申请换货处理服务。客服需要先确定商品是否符合换货要求，是否影响商品的\n二次销售。如果符合换货要求，提供给用户换货的地址，并请买家告知物流凭证，收到买家退还回的货物再换货发回去。\n３.折价\n折价是指当买家签收货物后对商品不满意或者商品存在瑕疵时，会向卖家反映商品情况，此事客服需要和买家协商处理，客\n服人员可以根据商品具体情况和买家协商是否折价、折价多少等，买家同意折价后客服需向买家退还相应的费用。"
+  },
+  {
+    "id": "nm-short-16",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下网店客服如何处理买家中差评。",
+    "answerText": "耐心倾听真诚道歉 → 提出完善解决方案（退换/折价/赠品）→ 引导买家修改中差评",
+    "rubric": [
+      {
+        "text": "耐心倾听真诚道歉",
+        "score": "得分点"
+      },
+      {
+        "text": "提出完善解决方案（退换/折价/赠品）",
+        "score": "得分点"
+      },
+      {
+        "text": "引导买家修改中差评",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "网店客服在处理中差评时需要遵循一定的流程和方法，具体介绍如下。\n１.耐心倾听，真诚道歉\n当买家向客服反映商品问题时，客服首先应耐心倾听买家的抱怨，真诚的向买家道歉，并向买家详细的解释原因，解除买家\n对于店铺的误解。\n２.提出完善的解决方案\n客服在遇到买家投诉时，应当立即着手处理，尽快提出合理的解决方案，如退换货、折价、送赠品等，尽量给买家一个满意\n的答复。\n３.引导买家修改中差评\n已经收到买家中差评之后，客服人员需主动联系买家，向买家诚恳道歉并了解差评的原因。通过与买家协商沟通，客服向买\n家提出令双方都满意的解决方案，为买家退换货或者折价。其次，恳请买家修改中差评。当然，如果是买家责任的话，也需\n要客服人员真诚的和买家沟通，恳请其修改中差评。"
+  },
+  {
+    "id": "nm-short-17",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下电子商务与物流之间的关系。",
+    "answerText": "相互促进影响：电商推动物流加速发展（实时控制/技术提升）；物流是电商重要组成部分",
+    "rubric": [
+      {
+        "text": "相互促进影响：电商推动物流加速发展（实时控制/技术提升）",
+        "score": "得分点"
+      },
+      {
+        "text": "物流是电商重要组成部分",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "电子商务与物流之间相互促进相互影响，一方面，电子商务推动物流产业加速发展；另一方面物流早已成为电子商务的重要\n组成部分。具体介绍如下：\n１.电子商务推动物流产业加速发展\n电子商务为物流创造一个虚拟空间，可使物流实现电子化实时控制，促进了物流技术和物流管理水平的提高，从而改变了物\n流企业对物流的组织和管理。\n２.物流成为电子商务的重要组成部分\n物流过程实质是商品或服务的流动过程，具体指运输、存储、配送、装卸和物流信息管理等活动，缺少了物流，电子商务的\n过程就不完整。"
+  },
+  {
+    "id": "nm-short-18",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下国内电子商务物流的发展概况。",
+    "answerText": "规模扩大；信息技术广泛；深度融入经济转型；跨境电商物流快；农村电商物流成新热点",
+    "rubric": [
+      {
+        "text": "规模扩大",
+        "score": "得分点"
+      },
+      {
+        "text": "信息技术广泛",
+        "score": "得分点"
+      },
+      {
+        "text": "深度融入经济转型",
+        "score": "得分点"
+      },
+      {
+        "text": "跨境电商物流快",
+        "score": "得分点"
+      },
+      {
+        "text": "农村电商物流成新热点",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "目前来说，国内电商物流的发展现状主要表现为以下几方面。\n１.发展规模不断扩大\n近年来，在我国电子商务快速发展的形势下，我国电商物流行业迎来发展黄金期，业务量持续高速增长，电商物流业务量占\n据全球首位。\n2.信息技术应用广泛\n电商物流企业的信息化、智能化进程日益加快，智慧物流逐步落地。\n3.深度融入经济转型升级\n电商物流企业深度融入经济转型升级，与经济关联度不断增强。企业主体从快递、邮政、运输、仓储等向生产流通行业扩\n展，并加快与电子商务企业相互渗透融合。\n4.跨境电商物流快速发展\n随着国际货运价格低位保持和居民消费水平不断提高，国内对跨境电子商务需求持续增长，跨境电商物流持续快速发展。\n5.农村电商物流成为新热点\n依托飞速发展的农村电商，农村电商物流规模也显著增长。据中国物流与采购联合会数据，2017年7月我国农村电商物流业\n务量同比去年增长40.2%，服务范围、服务速度、周转速度、服务满意度均有所提升，表现出农村电商物流市场培育与拓展\n齐头并进，量质齐行的局面。"
+  },
+  {
+    "id": "nm-short-19",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下国内电子商务物流的发展面临的问题。",
+    "answerText": "区域发展不平衡（东中西部差异）；物流企业竞争激烈（低价同质化）；最后一公里落地难",
+    "rubric": [
+      {
+        "text": "区域发展不平衡（东中西部差异）",
+        "score": "得分点"
+      },
+      {
+        "text": "物流企业竞争激烈（低价同质化）",
+        "score": "得分点"
+      },
+      {
+        "text": "最后一公里落地难",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "电商物流在快速发展的同时，同样也面临着一些亟需解决的问题，主要有以下几方面。\n１.电子商务物流发展不平衡影响电子商务的深入开展；\n受区域性影响，物流业发展不平衡，电商物流发展呈现东、中、西部差异。区域差异影响了商品流通规模，在一定程度上制\n约了社会化物流体系建设，不利于电商物流渠道的拓展。\n２.物流企业竞争激烈，影响行业健康有序发展\n电商物流业务迅速增长的同时，面临着企业经营模式单一、低价竞争、同质化发展等问题。\n３.最后一公里落地难导致网络难以全面铺开。由于配送情境复杂、技术设备人员和相关标准缺失等因素，从物流分拣中心\n到客户手中最后一公里物流需要大量临时物流决策，作业难以统一化、规模化管理，同时成本高、效果不佳。"
+  },
+  {
+    "id": "nm-short-20",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下网店使用快递模式的优缺点。",
+    "answerText": "最常用；发货快、价格灵活、支持上门取件与送货上门、可网络跟踪物流、服务质量不断提升快递模式是目前淘宝网、天猫商城等电商平台卖家使用最多的一种物流发货方式，快递的发货速度快，价格灵活，支持上门",
+    "rubric": [
+      {
+        "text": "最常用",
+        "score": "得分点"
+      },
+      {
+        "text": "发货快、价格灵活、支持上门取件与送货上门、可网络跟踪物流、服务质量不断提升快递模式是目前淘宝网、天猫商城等电商平台卖家使用最多的一种物流发货方式，快递的发货速度快，价格灵活，支持上门",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "取货和送货上门服务，同时还可以通过网络跟踪商品物流信息，给买卖双方带来便利。随着物流行业的快速发展，现在的民\n营快递公司越来越多，服务质量也有了很大提升。"
+  },
+  {
+    "id": "nm-short-21",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下影响网店物流选择的因素有哪些。",
+    "answerText": "快递价格（不盲目低价）；发货速度（自身+揽件+网点距离）；服务质量；快递安全（保险/保价/防护）",
+    "rubric": [
+      {
+        "text": "快递价格（不盲目低价）",
+        "score": "得分点"
+      },
+      {
+        "text": "发货速度（自身",
+        "score": "得分点"
+      },
+      {
+        "text": "揽件",
+        "score": "得分点"
+      },
+      {
+        "text": "网点距离）",
+        "score": "得分点"
+      },
+      {
+        "text": "服务质量",
+        "score": "得分点"
+      },
+      {
+        "text": "快递安全（保险/保价/防护）",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "简单来说，卖家在选择发货的快递时需要考虑的因素主要包括以下几点。\n１.快递价格\n快递价格与商品成本息息相关，但也决不能一味盲目地以低价位标准，如果低价的物流服务是以低质量的物流服务为代价，\n那么卖家将得不偿失。因此店铺仓储管理人员在发货前应当先了解下各个快递公司快递服务提供的报价。\n２.发货速度\n卖家在选择快递公司时，一定要注意快递的发货速度，首先自己的发货速度要快。其次，快递公司揽件和发货的速度要快。\n此外，卖家还应当考虑发货地址与附近快递网点之间的距离。\n３.服务质量\n卖家在选择快递公司时，最好亲自考察并对比所在区域的快递服务质量，选择服务质量比较高的快递公司。\n４.快递安全\n为了保证商品完好无损的送达客户手中，卖家在选择快递服务时，可以为商品购买保险，对于贵重物品应当做报价处理。此\n外，卖家在包装货物时要加强安全防护措施，可以在箱子上标注轻拿轻放等字样，叮嘱快递公司注意保护货物等。"
+  },
+  {
+    "id": "nm-short-22",
+    "subject": "new_media",
+    "chapter": "简答题（22 题）",
+    "type": "subjective",
+    "typeLabel": "简答题",
+    "stem": "请简要概述下网店仓储部门人员的工作内容。",
+    "answerText": "仓库主管（账目/盘点/库存监控）；审单发货专员（审单打印/验收）；仓库管理员（摆放/库位/配货）",
+    "rubric": [
+      {
+        "text": "仓库主管（账目/盘点/库存监控）",
+        "score": "得分点"
+      },
+      {
+        "text": "审单发货专员（审单打印/验收）",
+        "score": "得分点"
+      },
+      {
+        "text": "仓库管理员（摆放/库位/配货）",
+        "score": "得分点"
+      }
+    ],
+    "explanation": "仓储部门人员组织包括仓库主管、审单/发货专员、仓库管理员等，他们的工作职能和作用各不相同，具体介绍如下。\n１.仓库主管\n仓库主管是仓储部门的主要负责人，其主要工作是定期计算库存商品数量及仓库存储状况，保持账目清楚。定期对仓库产品\n进行盘点，做好库存监控，对于库存数量较少、生产日期临近或不生产的产品要及时告知运营部门，协商解决。\n２.审单、发货专员\n一般来说，对于中小卖家来说，仓库的工作人员较少，因此审单和发货工作多由一人或几人一起负责。审单员主要职责是快\n速审单、整理并打印订单及时的交给仓库管理员拣货配货。此外，配合售后、售前客服核对订单信息是否一致并打印订单。\n发货员的主要工作是根据订单信息，负责对来往货物的检查验收，确认产品名称、数量正确无误后入库。\n３.仓库管理员\n仓库管理员主要职责是管理仓库货品摆放以及对仓库库位的合理规划。具体来说，仓库管理员的工作内容包括整理发货订单\n并分类，核对订单信息，对订单进行配货。"
+  }
+]

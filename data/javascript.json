@@ -1,0 +1,1812 @@
+[
+  {
+    "id": "js-c01",
+    "subject": "javascript",
+    "chapter": "01 数组解构赋值",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "执行 let [x, y] = [1]; 后，变量 y 的值是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "null"
+      },
+      {
+        "key": "C",
+        "text": "undefined"
+      },
+      {
+        "key": "D",
+        "text": "报错 TypeError"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "数组解构按位置匹配，右边位数不够导致解构不成功时，对应变量的值为 undefined。"
+  },
+  {
+    "id": "js-c02",
+    "subject": "javascript",
+    "chapter": "01 数组解构赋值",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "执行 let [m = 5, n = 10] = [undefined, null]; 后，m 和 n 的值分别是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "5 和 10"
+      },
+      {
+        "key": "B",
+        "text": "undefined 和 null"
+      },
+      {
+        "key": "C",
+        "text": "5 和 null"
+      },
+      {
+        "key": "D",
+        "text": "undefined 和 10"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "ES6 解构默认值仅在数组成员严格等于 undefined 时生效；null 不严格等于 undefined，因此不触发默认值。"
+  },
+  {
+    "id": "js-c03",
+    "subject": "javascript",
+    "chapter": "01 数组解构赋值",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列数组解构赋值语句中，会直接报错的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "let [a, b] = [1, 2, 3];"
+      },
+      {
+        "key": "B",
+        "text": "let [a, , c] = [1, 2, 3];"
+      },
+      {
+        "key": "C",
+        "text": "let [foo] = 1;"
+      },
+      {
+        "key": "D",
+        "text": "let [x = 1] = [];"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "等号右边如果不是可遍历结构（如数字 1、false、NaN、null、undefined、普通对象 {}），数组解构会直接报 TypeError。"
+  },
+  {
+    "id": "js-c04",
+    "subject": "javascript",
+    "chapter": "01 数组解构赋值",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "执行 let [a = 1, b = a] = [2]; 后，b 的值是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "undefined"
+      },
+      {
+        "key": "D",
+        "text": "报错 ReferenceError"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "先匹配 a = 2，再匹配 b 时右边为空缺（undefined），触发默认值 b = a，此时 a 已经声明并赋值为 2。"
+  },
+  {
+    "id": "js-c05",
+    "subject": "javascript",
+    "chapter": "02 模板字符串",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "ES6 中用于定义模板字符串的标识符是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "单引号 ' '"
+      },
+      {
+        "key": "B",
+        "text": "双引号 \" \""
+      },
+      {
+        "key": "C",
+        "text": "反引号 ` `"
+      },
+      {
+        "key": "D",
+        "text": "井号 # #"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "模板字符串使用反引号（`）标识，可定义多行字符串并通过 ${} 嵌入变量与表达式。"
+  },
+  {
+    "id": "js-c06",
+    "subject": "javascript",
+    "chapter": "02 模板字符串",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "关于 ES6 模板字符串中的 ${} 占位符，下列说法错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "内部可以进行算术表达式运算"
+      },
+      {
+        "key": "B",
+        "text": "内部可以引用对象属性或调用函数"
+      },
+      {
+        "key": "C",
+        "text": "模板字符串支持嵌套使用"
+      },
+      {
+        "key": "D",
+        "text": "如果 ${} 中的变量未声明，会自动输出 undefined"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "模板字符串中如果引用了未声明的变量，会直接抛出 ReferenceError 报错，不会输出 undefined。"
+  },
+  {
+    "id": "js-c07",
+    "subject": "javascript",
+    "chapter": "02 模板字符串",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "在模板字符串中要原样输出反引号 ` 或反斜杠 \\，正确的做法是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "直接书写即可"
+      },
+      {
+        "key": "B",
+        "text": "在前面加反斜杠 \\ 进行转义"
+      },
+      {
+        "key": "C",
+        "text": "用双引号包裹"
+      },
+      {
+        "key": "D",
+        "text": "放在 ${} 中"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "讲义明确指出：在模板字符串中输出反引号 `、斜杠 /、反斜杠 \\ 时，前面需要用 \\ 转义。"
+  },
+  {
+    "id": "js-c08",
+    "subject": "javascript",
+    "chapter": "03 函数参数默认值",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列关于函数参数默认值的说法中，正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "参数默认值变量在函数体内可以用 let 再次声明"
+      },
+      {
+        "key": "B",
+        "text": "参数默认值变量在函数体内可以用 var 再次声明"
+      },
+      {
+        "key": "C",
+        "text": "使用参数默认值时允许函数有同名参数"
+      },
+      {
+        "key": "D",
+        "text": "带默认值的参数建议放在第一个位置"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "参数变量默认已声明，函数内不能用 let/const 重复声明，但用 var 可以；使用默认值时不能有同名参数，且默认参数应放在尾部。"
+  },
+  {
+    "id": "js-c09",
+    "subject": "javascript",
+    "chapter": "03 函数参数默认值",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "表达式 (function (a, b = 1, c) {}).length 的返回值是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "3"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "函数的 length 属性返回没有指定默认值的参数个数；如果设置了默认值的参数不是尾参数，length 不再计入后面的参数，因此只计入 a，结果为 1。"
+  },
+  {
+    "id": "js-c10",
+    "subject": "javascript",
+    "chapter": "03 函数参数默认值",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "表达式 (function (a, b, c = 5) {}).length 的返回值是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "0"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "length 属性不统计指定了默认值的参数 c，因此返回 2。"
+  },
+  {
+    "id": "js-c11",
+    "subject": "javascript",
+    "chapter": "03 函数参数默认值",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "函数 function move({x = 0, y = 0} = {}) { return [x, y]; } 在调用 move({x: 3}) 时返回（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "[3, 0]"
+      },
+      {
+        "key": "B",
+        "text": "[3, undefined]"
+      },
+      {
+        "key": "C",
+        "text": "[0, 0]"
+      },
+      {
+        "key": "D",
+        "text": "报错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "这是单个参数默认值（双重默认值）：传入 {x: 3} 时，x 匹配为 3，y 为 undefined 触发自身默认值 0，返回 [3, 0]。"
+  },
+  {
+    "id": "js-c12",
+    "subject": "javascript",
+    "chapter": "03 函数参数默认值",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "函数 function move({x, y} = {x: 0, y: 0}) { return [x, y]; } 在调用 move({x: 3}) 时返回（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "[3, 0]"
+      },
+      {
+        "key": "B",
+        "text": "[3, undefined]"
+      },
+      {
+        "key": "C",
+        "text": "[0, 0]"
+      },
+      {
+        "key": "D",
+        "text": "[undefined, undefined]"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "这是整体参数默认值：传入实参 {x: 3} 后不再使用整体默认值，而对象解构中 y 没有单独默认值，因此返回 [3, undefined]。"
+  },
+  {
+    "id": "js-c13",
+    "subject": "javascript",
+    "chapter": "04 rest 参数与扩展运算符",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "关于 ES6 的 rest 参数（...vals），下列说法错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "用于获取函数的多余参数并放入一个真正的数组中"
+      },
+      {
+        "key": "B",
+        "text": "rest 参数之后不能再有其他形参"
+      },
+      {
+        "key": "C",
+        "text": "函数的 length 属性包含 rest 参数"
+      },
+      {
+        "key": "D",
+        "text": "rest 参数与扩展运算符互为逆运算"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "函数的 length 属性不包括 rest 参数；且 rest 参数必须是最后一个参数，否则报 SyntaxError。"
+  },
+  {
+    "id": "js-c14",
+    "subject": "javascript",
+    "chapter": "04 rest 参数与扩展运算符",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "表达式 (function add(a, ...rest) {}).length 的值是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0"
+      },
+      {
+        "key": "B",
+        "text": "1"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "undefined"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "length 属性不计入 rest 参数，因此只统计 a，值为 1。"
+  },
+  {
+    "id": "js-c15",
+    "subject": "javascript",
+    "chapter": "04 rest 参数与扩展运算符",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "使用扩展运算符 const a2 = [...a1] 复制数组时，这种拷贝方式属于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "深拷贝"
+      },
+      {
+        "key": "B",
+        "text": "浅拷贝"
+      },
+      {
+        "key": "C",
+        "text": "引用赋值（完全同一个数组）"
+      },
+      {
+        "key": "D",
+        "text": "不可变冻结"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "扩展运算符、concat()、slice()、Object.assign() 复制或合并数组均为浅拷贝；基本类型互不影响，嵌套对象仍共享引用。"
+  },
+  {
+    "id": "js-c16",
+    "subject": "javascript",
+    "chapter": "04 rest 参数与扩展运算符",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列关于扩展运算符（...）用途的说法中，正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "[...'hello'] 的结果是 ['hello']"
+      },
+      {
+        "key": "B",
+        "text": "与解构赋值结合生成数组时，扩展运算符可以放在任意位置"
+      },
+      {
+        "key": "C",
+        "text": "扩展运算符可以将数组转为逗号分隔的参数序列"
+      },
+      {
+        "key": "D",
+        "text": "扩展运算符不能用于合并两个数组"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "[...'hello'] 结果为 ['h','e','l','l','o']；与解构结合时只能放最后一位；扩展运算符可用于参数序列、浅拷贝复制、合并数组、解构和字符串转数组。"
+  },
+  {
+    "id": "js-c17",
+    "subject": "javascript",
+    "chapter": "05 箭头函数与 this",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "如果箭头函数需要直接返回一个对象字面量，正确的写法是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "id => { id: id }"
+      },
+      {
+        "key": "B",
+        "text": "id => ({ id: id })"
+      },
+      {
+        "key": "C",
+        "text": "id => [{ id: id }]"
+      },
+      {
+        "key": "D",
+        "text": "id => return { id: id }"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "大括号会被解释为代码块，直接返回对象字面量时必须在对象外部加上圆括号 ()。"
+  },
+  {
+    "id": "js-c18",
+    "subject": "javascript",
+    "chapter": "05 箭头函数与 this",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "关于箭头函数的省略规则，下列说法错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "只有 1 个参数时可以省略圆括号 ()"
+      },
+      {
+        "key": "B",
+        "text": "0 个参数时可以省略圆括号 ()"
+      },
+      {
+        "key": "C",
+        "text": "函数体只有 1 条语句时可省略 {} 和 return"
+      },
+      {
+        "key": "D",
+        "text": "函数体有多条语句时必须写 {} 和 return"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "箭头函数只有 1 个参数时才能省略 ()；0 个参数（() => 5）或多个参数（(a, b) => a + b）都必须写圆括号。"
+  },
+  {
+    "id": "js-c19",
+    "subject": "javascript",
+    "chapter": "05 箭头函数与 this",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "关于箭头函数中的 this，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "箭头函数的 this 在调用时动态决定，谁调用指向谁"
+      },
+      {
+        "key": "B",
+        "text": "箭头函数没有自己的 this，其内部 this 指向定义时上层作用域的 this"
+      },
+      {
+        "key": "C",
+        "text": "箭头函数可以用 new 命令作为构造函数调用"
+      },
+      {
+        "key": "D",
+        "text": "箭头函数内部可以使用 arguments 获取实参列表"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "箭头函数没有自己的 this（固定指向上层作用域）、不能作为构造函数使用 new、不能用 yield，且内部没有 arguments / super / new.target。"
+  },
+  {
+    "id": "js-c20",
+    "subject": "javascript",
+    "chapter": "05 箭头函数与 this",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "在非严格模式下，普通函数作为对象的方法被调用时，函数内的 this 指向（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "window 全局对象"
+      },
+      {
+        "key": "B",
+        "text": "undefined"
+      },
+      {
+        "key": "C",
+        "text": "调用该方法的对象"
+      },
+      {
+        "key": "D",
+        "text": "函数本身"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "普通函数的 this 是动态的：对象方法中的 this 指向调用该方法的对象；全局直接调用指向 window（严格模式为 undefined）。"
+  },
+  {
+    "id": "js-c21",
+    "subject": "javascript",
+    "chapter": "05 箭头函数与 this",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列四个特性中，箭头函数不支持的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "简化函数语法"
+      },
+      {
+        "key": "B",
+        "text": "绑定外层作用域的 this"
+      },
+      {
+        "key": "C",
+        "text": "作为回调函数传给 setInterval"
+      },
+      {
+        "key": "D",
+        "text": "在函数体内使用 yield 命令"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "箭头函数不能使用 yield 命令，因此不能用作 Generator 函数。"
+  },
+  {
+    "id": "js-c22",
+    "subject": "javascript",
+    "chapter": "06 Map 与 Set",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "向一个空 Set 实例依次执行 s.add(NaN).add(NaN).add({}).add({}) 后，s.size 的值是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "1"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "在 Set 中两个 NaN 被视为相等（只保留 1 个），而两个 {} 是不同的对象引用（{} === {} 为 false），都会保留，因此 size 为 3。"
+  },
+  {
+    "id": "js-c23",
+    "subject": "javascript",
+    "chapter": "06 Map 与 Set",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "获取 Set 或 Map 实例中成员总数的属性名是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "length"
+      },
+      {
+        "key": "B",
+        "text": "count"
+      },
+      {
+        "key": "C",
+        "text": "size"
+      },
+      {
+        "key": "D",
+        "text": "total"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Set 和 Map 的实例属性都是 size，不是数组的 length。"
+  },
+  {
+    "id": "js-c24",
+    "subject": "javascript",
+    "chapter": "06 Map 与 Set",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "Map 数据结构相比传统 Object 对象最核心的优势是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "必须用字符串作为键名"
+      },
+      {
+        "key": "B",
+        "text": "各种类型的值（包括对象、数组、数字等）都可以作为键"
+      },
+      {
+        "key": "C",
+        "text": "不支持 for...of 遍历"
+      },
+      {
+        "key": "D",
+        "text": "读取未知键时会直接报错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "传统 Object 的键只能是字符串（或 Symbol），而 Map 的键可以是任意类型；读取未知键返回 undefined。"
+  },
+  {
+    "id": "js-c25",
+    "subject": "javascript",
+    "chapter": "06 Map 与 Set",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "关于 Set 的遍历方法，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "keys() 和 values() 返回的结果完全一致"
+      },
+      {
+        "key": "B",
+        "text": "Set 默认不具备 Iterator 接口"
+      },
+      {
+        "key": "C",
+        "text": "Set 添加元素的方法是 set()"
+      },
+      {
+        "key": "D",
+        "text": "Set 无法用于数组去重"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "Set 只有键值没有独立键名，因此 keys() 和 values() 行为完全一致；添加元素用 add()，常用 [...new Set(arr)] 去重。"
+  },
+  {
+    "id": "js-c26",
+    "subject": "javascript",
+    "chapter": "06 Map 与 Set",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "对同一个 Map 实例连续执行 map.set(1, 'aaa').set(1, 'bbb') 后，map.get(1) 的结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "'aaa'"
+      },
+      {
+        "key": "B",
+        "text": "'bbb'"
+      },
+      {
+        "key": "C",
+        "text": "['aaa', 'bbb']"
+      },
+      {
+        "key": "D",
+        "text": "undefined"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "对 Map 中同一个键名多次赋值，后面的值会覆盖前面的值。"
+  },
+  {
+    "id": "js-c27",
+    "subject": "javascript",
+    "chapter": "07 Symbol",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "执行 let s1 = Symbol('desc'); let s2 = Symbol('desc'); 后，表达式 s1 === s2 的结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "true"
+      },
+      {
+        "key": "B",
+        "text": "false"
+      },
+      {
+        "key": "C",
+        "text": "undefined"
+      },
+      {
+        "key": "D",
+        "text": "报错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Symbol 表示独一无二的值，传入的参数仅作为描述信息，相同描述生成的两个 Symbol 依然不相等。"
+  },
+  {
+    "id": "js-c28",
+    "subject": "javascript",
+    "chapter": "07 Symbol",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列关于 Symbol 作为对象属性名的说法中，正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "访问 Symbol 属性可以用点运算符 obj.s1"
+      },
+      {
+        "key": "B",
+        "text": "访问 Symbol 属性必须使用方括号 obj[s1]"
+      },
+      {
+        "key": "C",
+        "text": "for...in 循环可以遍历出对象的 Symbol 属性"
+      },
+      {
+        "key": "D",
+        "text": "Symbol 可以直接与字符串用 + 号拼接"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "点运算符后面总是字符串，访问 Symbol 属性必须用 []；Symbol 不能直接与其他类型运算，且会被 for...in 和 for...of 忽略。"
+  },
+  {
+    "id": "js-c29",
+    "subject": "javascript",
+    "chapter": "07 Symbol",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "获取对象上所有 Symbol 类型属性名应使用的方法是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "Object.keys(obj)"
+      },
+      {
+        "key": "B",
+        "text": "Object.values(obj)"
+      },
+      {
+        "key": "C",
+        "text": "Object.getOwnPropertySymbols(obj)"
+      },
+      {
+        "key": "D",
+        "text": "for...in 遍历"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Symbol 属性不会出现在 for...in、for...of、Object.keys() 中，必须使用 Object.getOwnPropertySymbols(obj) 获取。"
+  },
+  {
+    "id": "js-c30",
+    "subject": "javascript",
+    "chapter": "08 for...of 与 Iterator",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列数据结构中，默认不具备原生 Iterator 接口、不能直接用 for...of 遍历的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "Array"
+      },
+      {
+        "key": "B",
+        "text": "Map"
+      },
+      {
+        "key": "C",
+        "text": "Set"
+      },
+      {
+        "key": "D",
+        "text": "普通对象 Object"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "原生具备 Iterator 接口的有 Array、String、Map、Set、arguments、NodeList 等；普通对象 Object 默认不部署 Iterator 接口。"
+  },
+  {
+    "id": "js-c31",
+    "subject": "javascript",
+    "chapter": "08 for...of 与 Iterator",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "对比 for...in 和 for...of，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "for...in 遍历的是键值，for...of 遍历的是键名"
+      },
+      {
+        "key": "B",
+        "text": "for...in 适用于遍历普通对象或数组索引，for...of 适用于遍历可迭代对象的键值"
+      },
+      {
+        "key": "C",
+        "text": "两者都可以直接遍历普通对象 Object"
+      },
+      {
+        "key": "D",
+        "text": "for...of 只能遍历数组，不能遍历字符串"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "for...in 读取键名/索引（适合普通对象和数组）；for...of 自动调用 Iterator 接口读取键值（适合数组、字符串、Map、Set 等）。"
+  },
+  {
+    "id": "js-c32",
+    "subject": "javascript",
+    "chapter": "08 for...of 与 Iterator",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "下列操作中，不会默认调用 Iterator 接口的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "数组解构赋值"
+      },
+      {
+        "key": "B",
+        "text": "扩展运算符 ..."
+      },
+      {
+        "key": "C",
+        "text": "for...of 循环"
+      },
+      {
+        "key": "D",
+        "text": "Object.assign()"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "explanation": "默认调用 Iterator 接口的场合包括：解构赋值、扩展运算符 ...、for...of、Array.from()、Promise.all() 等。"
+  },
+  {
+    "id": "js-c33",
+    "subject": "javascript",
+    "chapter": "09 Promise",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "ES6 引入 Promise 的核心作用是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "把异步代码变成同步阻塞执行"
+      },
+      {
+        "key": "B",
+        "text": "解决多重回调函数嵌套（回调地狱），改写为链式调用"
+      },
+      {
+        "key": "C",
+        "text": "替代数组遍历"
+      },
+      {
+        "key": "D",
+        "text": "让 JavaScript 变成多线程语言"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Promise 解决异步编程中多重回调函数嵌套（强耦合/回调地狱）问题，将回调嵌套改为 .then().catch() 链式调用。"
+  },
+  {
+    "id": "js-c34",
+    "subject": "javascript",
+    "chapter": "09 Promise",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "关于 Promise 的特性与状态，下列说法错误的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "Promise 有 pending、resolved(fulfilled)、rejected 三种状态"
+      },
+      {
+        "key": "B",
+        "text": "Promise 状态一旦改变就会一直保持，不可逆转"
+      },
+      {
+        "key": "C",
+        "text": "Promise 对象本身就是异步操作"
+      },
+      {
+        "key": "D",
+        "text": "Promise 的状态不受外界影响，只由异步操作结果决定"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "讲义原话重点：Promise 本身不是异步的，它只是一个容器/对象，内部保存着某个未来才会结束的异步操作。"
+  },
+  {
+    "id": "js-c35",
+    "subject": "javascript",
+    "chapter": "09 Promise",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "Promise 的状态只能发生的合法流转是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "resolved -> rejected"
+      },
+      {
+        "key": "B",
+        "text": "pending -> resolved 或 pending -> rejected"
+      },
+      {
+        "key": "C",
+        "text": "rejected -> pending"
+      },
+      {
+        "key": "D",
+        "text": "任意两种状态之间可互相切换"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "Promise 状态只能从 pending 单向变为 resolved（fulfilled）或 rejected，定型后永不再变。"
+  },
+  {
+    "id": "js-c36",
+    "subject": "javascript",
+    "chapter": "10 Generator 与 next() 参数",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "调用 Generator 函数（function* gen() {}）时，函数体内的代码会（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "立即全部执行完毕"
+      },
+      {
+        "key": "B",
+        "text": "不立即执行，而是返回一个遍历器对象（Iterator）"
+      },
+      {
+        "key": "C",
+        "text": "执行到最后一个 yield"
+      },
+      {
+        "key": "D",
+        "text": "直接返回 return 的值"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "调用 Generator 函数后，函数并不执行，返回的也不是函数运行结果，而是一个指向内部状态的遍历器对象，需调用 next() 推进。"
+  },
+  {
+    "id": "js-c37",
+    "subject": "javascript",
+    "chapter": "10 Generator 与 next() 参数",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "使用 for...of 自动遍历 Generator 函数生成的遍历器对象时，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "每次循环拿到的都是 {value, done} 对象"
+      },
+      {
+        "key": "B",
+        "text": "for...of 会遍历到 return 语句返回的值"
+      },
+      {
+        "key": "C",
+        "text": "for...of 只遍历 yield 产出的值，一旦遇到 done 为 true（即 return）立刻停止且不包含 return 值"
+      },
+      {
+        "key": "D",
+        "text": "必须手动在循环里调用 next()"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "必考坑点：for...of 可自动遍历 Generator 且直接拿到 yield 的值，但它绝不会遍历 return 语句返回的值。"
+  },
+  {
+    "id": "js-c38",
+    "subject": "javascript",
+    "chapter": "10 Generator 与 next() 参数",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "在 Generator 函数中，给 next(val) 方法传入参数时，该参数的含义是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "作为当前这次 yield 的输出结果"
+      },
+      {
+        "key": "B",
+        "text": "作为上一个 yield 表达式的返回值"
+      },
+      {
+        "key": "C",
+        "text": "作为整个 Generator 函数的最终 return 值"
+      },
+      {
+        "key": "D",
+        "text": "作为下一个 yield 的参数"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "yield 表达式本身没有返回值，给 next(val) 传参时，该参数会被当作上一个 yield 表达式的返回值。"
+  },
+  {
+    "id": "js-c39",
+    "subject": "javascript",
+    "chapter": "10 Generator 与 next() 参数",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "关于 Generator 函数调用 next() 传参的时机，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "第 1 次调用 next() 必须传参，否则报错"
+      },
+      {
+        "key": "B",
+        "text": "第 1 次调用 next() 无需传参（传了也无效），传参必须从第 2 次调用开始"
+      },
+      {
+        "key": "C",
+        "text": "只有在最后一次调用 next() 时才能传参"
+      },
+      {
+        "key": "D",
+        "text": "任何一次调用都不能传参"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "因为 next() 的参数代表上一个 yield 的返回值，而第 1 次调用 next() 只是启动遍历器，前面没有 yield，所以从第 2 次开始传参。"
+  },
+  {
+    "id": "js-c40",
+    "subject": "javascript",
+    "chapter": "11 字符串与对象扩展",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "执行 'abbc'.replaceAll('b', '$`') 的结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "'abbc'"
+      },
+      {
+        "key": "B",
+        "text": "'aaabc'"
+      },
+      {
+        "key": "C",
+        "text": "'abccc'"
+      },
+      {
+        "key": "D",
+        "text": "'a$c'"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "$` 表示匹配结果前面的文本：第 1 个 b 前面是 'a'，第 2 个 b 前面是 'ab'，替换后 'a' + 'a' + 'ab' + 'c' = 'aaabc'。"
+  },
+  {
+    "id": "js-v01",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，执行结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "'abccc'"
+      },
+      {
+        "key": "B",
+        "text": "'aaabc'"
+      },
+      {
+        "key": "C",
+        "text": "'abbc'"
+      },
+      {
+        "key": "D",
+        "text": "'a$c'"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "$' 表示匹配结果后面的文本：第 1 个 b 后面是 'bc'，第 2 个 b 后面是 'c'，替换后 'a' + 'bc' + 'c' + 'c' = 'abccc'。",
+    "code": "'abbc'.replaceAll('b', `$'`)"
+  },
+  {
+    "id": "js-v02",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，最后一行 b.next(10) 返回对象的 value 是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10"
+      },
+      {
+        "key": "B",
+        "text": "24"
+      },
+      {
+        "key": "C",
+        "text": "34"
+      },
+      {
+        "key": "D",
+        "text": "NaN"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "第 1 次 next() 产出 6+1=7；第 2 次 next(9) 使 y=2*9=18，产出 18/3=6；第 3 次 next(10) 使 z=10，最终 return 6+18+10=34。",
+    "code": "function* foo(x) {\n  var y = 2 * (yield (x + 1));\n  var z = yield (y / 3);\n  return (x + y + z);\n}\nvar b = foo(6);\nb.next();\nb.next(9);\nb.next(10);"
+  },
+  {
+    "id": "js-v03",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，b.next(6) 返回对象的 value 是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "4"
+      },
+      {
+        "key": "C",
+        "text": "6"
+      },
+      {
+        "key": "D",
+        "text": "12"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "第 1 次 b.next() 产出 3+1=4；第 2 次 b.next(6) 将 6 作为上一个 yield 的值，y = 2 * 6 = 12，接着产出 y / 3 = 4。",
+    "code": "function* foo(x) {\n  var y = 2 * (yield (x + 1));\n  var z = yield (y / 3);\n  return (x + y + z);\n}\nvar b = foo(3);\nb.next();\nb.next(6);"
+  },
+  {
+    "id": "js-v04",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，调用 move({}) 的返回值是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "[0, 0]"
+      },
+      {
+        "key": "B",
+        "text": "[1, 2]"
+      },
+      {
+        "key": "C",
+        "text": "[undefined, undefined]"
+      },
+      {
+        "key": "D",
+        "text": "报错 TypeError"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "这是整体参数默认值：传入实参 {} 后不再使用整体默认值 {x:1, y:2}，对 {} 解构 {x, y} 得到 [undefined, undefined]。",
+    "code": "function move({x, y} = {x: 1, y: 2}) {\n  return [x, y];\n}\nmove({});"
+  },
+  {
+    "id": "js-v05",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，调用 move({y: 9}) 的返回值是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "[undefined, 9]"
+      },
+      {
+        "key": "B",
+        "text": "[1, 9]"
+      },
+      {
+        "key": "C",
+        "text": "[1, 2]"
+      },
+      {
+        "key": "D",
+        "text": "[9, 2]"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "这是双重默认值：传入 {y: 9} 时，x 未传触发单个默认值 1，y 匹配为 9，返回 [1, 9]。",
+    "code": "function move({x = 1, y = 2} = {}) {\n  return [x, y];\n}\nmove({y: 9});"
+  },
+  {
+    "id": "js-v06",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，最终返回的结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "[3, 6, 9]"
+      },
+      {
+        "key": "B",
+        "text": "[[3], [6], [9]]"
+      },
+      {
+        "key": "C",
+        "text": "[[[3]], [[6]], [[9]]]"
+      },
+      {
+        "key": "D",
+        "text": "[1, 2, 3]"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "flatMap 先 map 得 [[[3]], [[6]], [[9]]]，再执行一层 flat() 拉平外层，结果为 [[3], [6], [9]]。",
+    "code": "[1, 2, 3].flatMap(x => [[x * 3]])"
+  },
+  {
+    "id": "js-v07",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，控制台输出的 arr[1] 和 arr[2].name 分别是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "20 和 'B'"
+      },
+      {
+        "key": "B",
+        "text": "99 和 'B'"
+      },
+      {
+        "key": "C",
+        "text": "20 和 'A'"
+      },
+      {
+        "key": "D",
+        "text": "99 和 'A'"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "explanation": "slice() 为浅拷贝：修改 clone[1]=99 不影响原数组基本类型 arr[1](仍为 20)；修改 clone[2].name 会同步影响原数组对象 arr[2].name('B')。",
+    "code": "let arr = [10, 20, { name: 'A' }];\nlet clone = arr.slice();\nclone[1] = 99;\nclone[2].name = 'B';\nconsole.log(arr[1], arr[2].name);"
+  },
+  {
+    "id": "js-v08",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，数组执行 copyWithin 后的结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "[1, 2, 3, 4, 5]"
+      },
+      {
+        "key": "B",
+        "text": "[4, 5, 3, 4, 5]"
+      },
+      {
+        "key": "C",
+        "text": "[4, 2, 3, 4, 5]"
+      },
+      {
+        "key": "D",
+        "text": "[5, 2, 3, 4, 5]"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "copyWithin(0, -2, -1) 表示将倒数第 2 位（值 4）到倒数第 1 位之前（不含 5）复制到索引 0，结果为 [4, 2, 3, 4, 5]。",
+    "code": "[1, 2, 3, 4, 5].copyWithin(0, -2, -1)"
+  },
+  {
+    "id": "js-v09",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，控制台输出的结果是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "100"
+      },
+      {
+        "key": "B",
+        "text": "200"
+      },
+      {
+        "key": "C",
+        "text": "undefined"
+      },
+      {
+        "key": "D",
+        "text": "报错"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "explanation": "Map 对引用类型键按内存地址比较，set 时传入的 ['k'] 与 get 时新建的 ['k'] 不是同一个数组引用，因此返回 undefined。",
+    "code": "const m = new Map();\nm.set(['k'], 100);\nconsole.log(m.get(['k']));"
+  },
+  {
+    "id": "js-v10",
+    "subject": "javascript",
+    "chapter": "12 读代码算结果变式",
+    "type": "single",
+    "typeLabel": "单选题",
+    "stem": "阅读下方代码，控制台依次输出的数组内容是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "[1, 2, 3]"
+      },
+      {
+        "key": "B",
+        "text": "[1, 2]"
+      },
+      {
+        "key": "C",
+        "text": "[1, 2, 3, 4]"
+      },
+      {
+        "key": "D",
+        "text": "[1]"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "explanation": "for...of 自动遍历 Generator 时只收集 yield 产出的值（1 和 2），遇到 return 3（done: true）立刻停止且不包含 3。",
+    "code": "function* g() {\n  yield 1;\n  yield 2;\n  return 3;\n}\nconsole.log([...g()]);"
+  },
+  {
+    "id": "js-big-01",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 1 · 读代码",
+    "stem": "【大题 1：箭头函数与 this】阅读下方代码，写出 3 秒后控制台输出的两行结果，并说明 s1 与 s2 不同的原因。",
+    "code": "function Timer() {\n  this.s1 = 0;\n  this.s2 = 0;\n  // 箭头函数\n  setInterval(() => this.s1++, 1000);\n  // 普通函数\n  setInterval(function () {\n    this.s2++;\n  }, 1000);\n}\nvar timer = new Timer();\nsetTimeout(() => console.log('s1: ', timer.s1), 3000);\nsetTimeout(() => console.log('s2: ', timer.s2), 3000);",
+    "answerText": "s1: 3\ns2: 0",
+    "rubric": [
+      {
+        "text": "输出 s1: 3 —— 箭头函数没有自己的 this，绑定定义时外层 Timer 实例，每 1 秒 timer.s1 自增 1。",
+        "score": "核心点 1"
+      },
+      {
+        "text": "输出 s2: 0 —— 普通函数作为定时器回调运行时 this 指向全局对象 window，修改的不是 timer.s2。",
+        "score": "核心点 2"
+      }
+    ],
+    "explanation": "原题位置：第 5 章 箭头函数.html（第 38–56 行）。考情提示：一个放普通函数、一个放箭头函数（另留意 ** 为幂运算）。"
+  },
+  {
+    "id": "js-big-02",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 2 · 读代码",
+    "stem": "【大题 2：函数参数默认值与 length】写出下方两段 move() 四个调用语句的返回值，以及四个匿名函数的 length 属性值。",
+    "code": "// ① 单个参数默认值（双重默认值）\nfunction move1({x = 0, y = 0} = {}) { return [x, y]; }\nmove1({x: 3, y: 8});\nmove1({x: 3});\nmove1({});\nmove1();\n\n// ② 整体参数默认值\nfunction move2({x, y} = { x: 0, y: 0 }) { return [x, y]; }\nmove2({x: 3, y: 8});\nmove2({x: 3});\nmove2({});\nmove2();\n\n// ③ length 属性\n(function (a) {}).length\n(function (a = 5) {}).length\n(function (a, b, c = 5) {}).length\n(function (a = 0, b, c) {}).length\n(function (a, b = 1, c) {}).length",
+    "answerText": "move1: [3, 8] / [3, 0] / [0, 0] / [0, 0]\nmove2: [3, 8] / [3, undefined] / [undefined, undefined] / [0, 0]\nlength: 1 / 0 / 2 / 0 / 1",
+    "rubric": [
+      {
+        "text": "move1（双重默认值）：四个调用依次返回 [3, 8]、[3, 0]、[0, 0]、[0, 0]。",
+        "score": "要点 1"
+      },
+      {
+        "text": "move2（整体默认值）：只有什么都不传 move2() 才触发 {x:0, y:0}；传 {x:3} 得 [3, undefined]，传 {} 得 [undefined, undefined]。",
+        "score": "要点 2"
+      },
+      {
+        "text": "length 属性：只算未指定默认值的参数，且默认参数不在尾部时后面的参数也不再计入（1, 0, 2, 0, 1）。",
+        "score": "要点 3"
+      }
+    ],
+    "explanation": "原题位置：第 2 章 函数参数的解构赋值.html & 第 5 章 函数的默认参数.html。"
+  },
+  {
+    "id": "js-big-03",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 3 · 读代码",
+    "stem": "【大题 3：replaceAll 特殊符号】写出下方 5 行 replaceAll 语句的返回值（重点区分 $` 与 $'）。",
+    "code": "'abbc'.replaceAll('b', '$&')\n'abbc'.replaceAll('b', '$`')\n'abbc'.replaceAll('b', `$'`)\n'abbc'.replaceAll(/(ab)(bc)/g, '$2$1')\n'abc'.replaceAll('b', '$$')",
+    "answerText": "'abbc' / 'aaabc' / 'abccc' / 'bcab' / 'a$c'",
+    "rubric": [
+      {
+        "text": "$& 表示匹配字符串本身 -> 'abbc'。",
+        "score": "符号 1"
+      },
+      {
+        "text": "$`（必考二选一）表示匹配结果前面的文本 -> 第 1 个 b 换 'a'，第 2 个 b 换 'ab' -> 'aaabc'。",
+        "score": "重点 1"
+      },
+      {
+        "text": "$'（必考二选一）表示匹配结果后面的文本 -> 第 1 个 b 换 'bc'，第 2 个 b 换 'c' -> 'abccc'。",
+        "score": "重点 2"
+      },
+      {
+        "text": "$2$1 交换分组 -> 'bcab'；$$ 代表字面量 $ -> 'a$c'。",
+        "score": "符号 3"
+      }
+    ],
+    "explanation": "考情要点：期末重点考第二个 $`（前文本）和第三个 $'（后文本）二选一。"
+  },
+  {
+    "id": "js-big-04",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 4 · 推演过程",
+    "stem": "【大题 4：类数组对象执行 copyWithin】写出下方代码的执行结果，并按课件四步写出解题过程。",
+    "code": "[1, 2, 3, 4, 5].copyWithin(0, 3, 4)\n[1, 2, 3, 4, 5].copyWithin(0, -2, -1)\n\n// ★ 重点原题：\n[].copyWithin.call({length: 5, 3: 1}, 0, 3)",
+    "answerText": "数组结果：[4, 2, 3, 4, 5]；类数组重点原题结果：{0: 1, 3: 1, length: 5}",
+    "rubric": [
+      {
+        "text": "1. call 更改指针指向类数组对象：[{length:5, 3:1}].copyWithin(0, 3)",
+        "score": "步骤 1"
+      },
+      {
+        "text": "2. 补全索引并限定取值范围(默认到 length=5)：[{0:undefined, 1:undefined, 2:undefined, 3:1, 4:undefined, length:5}].copyWithin(0, 3, 5)",
+        "score": "步骤 2"
+      },
+      {
+        "text": "3. 将索引 3,4 的值复制到索引 0,1：1 替换 0 的 undefined，undefined 替换 1 的 undefined。",
+        "score": "步骤 3"
+      },
+      {
+        "text": "4. 提取有效值得到最终对象：{0: 1, 3: 1, length: 5}。",
+        "score": "步骤 4"
+      }
+    ],
+    "explanation": "原题位置：第 7 章 数组的相关方法.html（第 8–24 行）。注意写清四步推演过程。"
+  },
+  {
+    "id": "js-big-05",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 5 · 读代码",
+    "stem": "【大题 5：flatMap 嵌套版本】写出下方两段 flatMap 的中间步骤和最终输出结果。",
+    "code": "[2, 3, 4].flatMap((x) => [x, x * 2])\n\n// ★ 重点考嵌套版本：\n[1, 2, 3, 4].flatMap(x => [[x * 2]])",
+    "answerText": "第一行：[2, 4, 3, 6, 4, 8]\n嵌套版本：[[2], [4], [6], [8]]",
+    "rubric": [
+      {
+        "text": "flatMap 先对每个元素执行 map，再对结果执行一层 flat()（只拉平除最外层之外的第一层）。",
+        "score": "原理"
+      },
+      {
+        "text": "嵌套版 map 后得 [[[2]], [[4]], [[6]], [[8]]]，再 flat() 一层得 [[2], [4], [6], [8]]。",
+        "score": "重点结果"
+      }
+    ],
+    "explanation": "原题位置：第 7 章 数组的相关方法.html（第 95–102 行）。切记 flatMap 只展开 1 层，不会把二维嵌套全拉平！"
+  },
+  {
+    "id": "js-big-06",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 6 · 读代码",
+    "stem": "【大题 6：数组浅拷贝 concat / slice】写出下方代码中 console.log 输出的 arr 和 arr_clone 的值，并说明基本类型与引用类型变化不同的原因。",
+    "code": "let arr = [1, 3, { username: 'three' }];\nlet arr_clone = arr.slice(); // 换成 arr.concat() 结果一致\narr_clone[1] = 2;\narr_clone[2].username = 'four';\nconsole.log(\"arr: \", arr);\nconsole.log(\"arr_clone: \", arr_clone);",
+    "answerText": "arr: [1, 3, {username: 'four'}]\narr_clone: [1, 2, {username: 'four'}]",
+    "rubric": [
+      {
+        "text": "基本类型（索引 1 的数字 3）互不影响：arr[1] 仍为 3，arr_clone[1] 变为 2。",
+        "score": "要点 1"
+      },
+      {
+        "text": "复杂/引用类型（索引 2 的对象）共享同一内存地址：修改 arr_clone[2].username 后，arr[2].username 也同步变为 'four'。",
+        "score": "要点 2"
+      },
+      {
+        "text": "concat()、slice()、扩展运算符 ... 实现的都是浅拷贝。",
+        "score": "要点 3"
+      }
+    ],
+    "explanation": "原题位置：第 7 章 深拷贝与浅拷贝.html（第 56–92 行）。"
+  },
+  {
+    "id": "js-big-07",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 7 · 改写代码",
+    "stem": "【大题 7：ES5 改写为 ES6 模板字符串】将下方 ES5 字符串拼接改写为 ES6 模板字符串，并写出反引号、斜杠、反斜杠的转义写法。",
+    "code": "const now = new Date();\nconst year = now.getFullYear();\nconst month = now.getMonth() + 1;\nconst date = now.getDate();\n\n// 请将下面这行改写为 ES6 模板字符串：\nconsole.log('今天是' + year + '年' + month + '月' + date + '日');",
+    "answerText": "console.log(`今天是${year}年${month}月${date}日`);",
+    "rubric": [
+      {
+        "text": "外层改用反引号 ` `，变量用 ${year}、${month}、${date} 嵌入。",
+        "score": "改写得分"
+      },
+      {
+        "text": "转义规则：反引号 \\`、斜杠 \\/、反斜杠 \\\\ 前面都要加反斜杠 \\。",
+        "score": "转义要点"
+      }
+    ],
+    "explanation": "原题位置：第 3 章 模板字符串.html。注意不要把反引号写成单引号，也不要漏掉 $ 符号。"
+  },
+  {
+    "id": "js-big-08a",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 8（A 卷）· Map",
+    "stem": "【大题 8 · A 卷 Map 操作方法】写出下方 Map 操作代码每行的返回结果或最终输出。",
+    "code": "const map = new Map([['name', '张三'], ['title', 'Author']]);\nmap.size\nmap.has('name')\nmap.get('name')\nmap.set(1, 'aaa').set(1, 'bbb');\nmap.get(1)\nmap.get('unknown')\n\nconst map2 = new Map();\nconst k1 = ['a'], k2 = ['a'];\nmap2.set(k1, 111).set(k2, 222);\nmap2.get(k1)\nmap2.get(k2)",
+    "answerText": "2 / true / '张三' / 'bbb' / undefined / 111 / 222",
+    "rubric": [
+      {
+        "text": "map.size=2，has('name')=true，get('name')='张三'。",
+        "score": "基础操作"
+      },
+      {
+        "text": "同键赋值后覆盖前：get(1)='bbb'；读未知键返回 undefined。",
+        "score": "覆盖与缺失"
+      },
+      {
+        "text": "引用类型作键按内存地址区分：k1 与 k2 是不同数组，分别返回 111 和 222。",
+        "score": "易错点"
+      },
+      {
+        "text": "熟记 Map 增删改查：set(k,v) / get(k) / has(k) / delete(k) / clear() / size 及 keys/values/entries/forEach 遍历。",
+        "score": "方法清单"
+      }
+    ],
+    "explanation": "A 卷重点考 Map 操作方法与引用类型作为键的区分。"
+  },
+  {
+    "id": "js-big-08b",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 8（B 卷）· Set",
+    "stem": "【大题 8 · B 卷 Set 操作方法】写出下方 Set 去重与操作代码每行的结果。",
+    "code": "const set = new Set([1, 2, 3, 4, 4]);\n[...set]\nconst str_set = new Set('ababbc');\n[...str_set]\n\nlet s1 = new Set();\ns1.add(1).add(2).add(2);\ns1.size\ns1.has(1)\ns1.delete(2)\ns1.has(2)\ns1.clear()\ns1.size",
+    "answerText": "[1, 2, 3, 4] / ['a', 'b', 'c'] / 2 / true / true / false / 0",
+    "rubric": [
+      {
+        "text": "数组去重得 [1, 2, 3, 4]，字符串去重得 ['a', 'b', 'c']。",
+        "score": "去重"
+      },
+      {
+        "text": "s1.add(1).add(2).add(2) 后 size 为 2，has(1)=true，delete(2) 返回 true，之后 has(2)=false，clear() 后 size=0。",
+        "score": "操作返回值"
+      },
+      {
+        "text": "遍历方法：keys() 与 values() 结果一致，entries() 返回 [值, 值]。",
+        "score": "遍历特性"
+      }
+    ],
+    "explanation": "B 卷重点考 Set 去重、add/has/delete/clear/size 及遍历方法。"
+  },
+  {
+    "id": "js-big-09",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 9 · 改错题",
+    "stem": "【大题 9：super 关键字改错】下方 3 段代码都会报错，请指出为什么报错，并写出正确的修改方式。",
+    "code": "// 错误 1（写在属性中）\nconst obj1 = { foo: super.foo };\n\n// 错误 2（箭头函数）\nconst obj2 = { foo: () => super.foo };\n\n// 错误 3（普通函数非简写）\nconst obj3 = {\n  foo: function () {\n    return super.foo;\n  }\n};",
+    "answerText": "super 关键字只能用在对象方法的简写形式中（find() { return super.foo; }）。",
+    "rubric": [
+      {
+        "text": "报错原因：super 目前只能用在对象的方法简写形式中；写在普通属性、箭头函数、或 function 非简写方法中都会报语法错误。",
+        "score": "原因"
+      },
+      {
+        "text": "正确改法：const obj = { foo: 'world', find() { return super.foo; } }; 并通过 Object.setPrototypeOf(obj, proto) 绑定原型。",
+        "score": "改错"
+      }
+    ],
+    "explanation": "考情要点：报错行不等于要改的行！改错时要把方法改成 ES6 对象方法简写 find() { return super.foo; }。"
+  },
+  {
+    "id": "js-big-10a",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 10（A 卷）· 默写",
+    "stem": "【大题 10 · A 卷 Promise 默写】请在下方草稿框默写创建一个 Promise 实例的完整结构（包含 resolve / reject 状态变更，以及 .then() 成功回调与 .catch() 失败回调）。",
+    "code": "// 默写要求：\n// 1. new Promise((resolve, reject) => { ... })\n// 2. 根据条件调用 resolve(value) 或 reject(error)\n// 3. 使用 .then() 接收成功结果，.catch() 捕获失败原因",
+    "answerText": "见下方标准默写模板",
+    "rubric": [
+      {
+        "text": "new Promise((resolve, reject) => { ... }) 两个固定形参写对。",
+        "score": "结构"
+      },
+      {
+        "text": "成功调用 resolve(value)（pending -> resolved），失败调用 reject(error)（pending -> rejected）。",
+        "score": "状态流转"
+      },
+      {
+        "text": "链式调用 .then(data => { ... }).catch(err => { ... }) 处理结果。",
+        "score": "回调"
+      }
+    ],
+    "explanation": "标准模板：\nnew Promise((resolve, reject) => {\n  if (/* 异步操作成功 */) {\n    resolve(value);\n  } else {\n    reject(error);\n  }\n}).then(data => {\n  console.log('成功:', data);\n}).catch(err => {\n  console.log('失败:', err);\n});"
+  },
+  {
+    "id": "js-big-10b",
+    "subject": "javascript",
+    "chapter": "期末原题代码大题（1~10）",
+    "type": "code",
+    "typeLabel": "原题大题 10（B 卷）· 推演",
+    "stem": "【大题 10 · B 卷 Generator next() 传参】推演下方不传参（newGen）和传参（b）两种情况下，三次调用 next() 的返回对象。",
+    "code": "function* foo(x) {\n  var y = 2 * (yield (x + 1));\n  var z = yield (y / 3);\n  return (x + y + z);\n}\n\n// 1. 不传参\nlet newGen = foo(5);\nnewGen.next();\nnewGen.next();\nnewGen.next();\n\n// 2. 传参\nvar b = foo(5);\nb.next();\nb.next(12);\nb.next(13);",
+    "answerText": "不传参：{value:6, done:false} -> {value:NaN, done:false} -> {value:NaN, done:true}\n传参：{value:6, done:false} -> {value:8, done:false} -> {value:42, done:true}",
+    "rubric": [
+      {
+        "text": "不传参：第 1 次 5+1=6；第 2 次上一 yield 为 undefined，y=2*undefined=NaN，返回 NaN；第 3 次返回 NaN 且 done:true。",
+        "score": "不传参"
+      },
+      {
+        "text": "传参第 1 次 b.next()：{ value: 6, done: false }（x=5，产出 5+1=6）。",
+        "score": "步骤 1"
+      },
+      {
+        "text": "传参第 2 次 b.next(12)：把 12 赋给上一次 yield，y = 2*12 = 24，产出 24/3 = 8 -> { value: 8, done: false }。",
+        "score": "步骤 2"
+      },
+      {
+        "text": "传参第 3 次 b.next(13)：把 13 赋给上一次 yield，z = 13，return 5+24+13 = 42 -> { value: 42, done: true }。",
+        "score": "步骤 3"
+      }
+    ],
+    "explanation": "考试可能只改初始数值（如把 5、12、13 换掉），核心口诀：next(参数) 替换的是【上一个 yield (...) 整体】的值。"
+  }
+]
