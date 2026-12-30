@@ -1874,63 +1874,30 @@
   {
     "id": "py-oop-1",
     "subject": "python",
-    "chapter": "项目五 · OOP 手写简答模板",
+    "chapter": "项目五 · OOP 手写简答原题",
     "type": "code",
-    "typeLabel": "手写程序简答（模板 A）",
-    "stem": "【模板 A · 学生基本信息管理】请手写定义一个 Student 类：\n1. 定义类属性 school = \"XX学院\"；\n2. 定义构造方法 __init__ 初始化公有属性 name 和私有属性 __score；\n3. 定义私有方法 __check 判断成绩是否 >= 60；\n4. 定义公开方法 set_score(s) 带 0~100 校验修改成绩，以及 show() 打印学校、姓名、成绩和及格状态；\n5. 在类外部实例化对象 s1 并调用 show() 和 set_score() 验证。",
-    "code": "# 请先在下方草稿框默写完整 Python 类代码，写完后点击核对标准模板与 5 步检查清单",
-    "answerText": "见下方模板 A 标准手写代码与 5 步检查清单",
+    "typeLabel": "手写程序简答（原题）",
+    "stem": "编写一个 Student 类，定义该类的构造方法，使之能够初始化姓名、性别、分数三个属性，其中分数为私有属性。",
+    "code": "# 5 行代码即可搞定，写完核对下方标准答案与采分点",
+    "answerText": "见下方 5 行标准手写代码",
     "rubric": [
       {
-        "text": "检查 1：class / def / if / else 行尾全部加了英文冒号 :。",
-        "score": "必查 1"
+        "text": "正确定义类：class Student:（不带 self，末尾有英文冒号 :）。",
+        "score": "采分点 1"
       },
       {
-        "text": "检查 2：类内每个实例方法第一个形参都写了 self。",
-        "score": "必查 2"
+        "text": "正确定义构造方法：def __init__(self, name, gender, score):（def 开头、双下划线、首参 self、末尾冒号）。",
+        "score": "采分点 2"
       },
       {
-        "text": "检查 3：类内访问实例属性和私有方法都带了 self. 前缀。",
-        "score": "必查 3"
+        "text": "正确初始化公有属性：self.name = name 与 self.gender = gender。",
+        "score": "采分点 3"
       },
       {
-        "text": "检查 4：__init__ 与 __score / __check 的双下划线书写完整。",
-        "score": "必查 4"
-      },
-      {
-        "text": "检查 5：类外部写了实例化对象 s1 = Student(...) 及方法调用。",
-        "score": "必查 5"
+        "text": "正确初始化私有属性：self.__score = score（双下划线 __ 开头）。",
+        "score": "采分点 4"
       }
     ],
-    "explanation": "class Student:\n    school = \"XX学院\"\n\n    def __init__(self, name, score):\n        self.name = name\n        self.__score = score\n\n    def __check(self):\n        return self.__score >= 60\n\n    def set_score(self, s):\n        if 0 <= s <= 100:\n            self.__score = s\n        else:\n            print(\"成绩无效\")\n\n    def show(self):\n        res = \"及格\" if self.__check() else \"不及格\"\n        print(self.school, self.name, self.__score, res)\n\ns1 = Student(\"张三\", 88)\ns1.show()\ns1.set_score(55)\ns1.show()"
-  },
-  {
-    "id": "py-oop-2",
-    "subject": "python",
-    "chapter": "项目五 · OOP 手写简答模板",
-    "type": "code",
-    "typeLabel": "手写程序简答（模板 B）",
-    "stem": "【模板 B · 校园卡 / 账户管理变式】请手写定义一个 CampusCard 类：\n1. 定义类属性 card_type = \"学生卡\"；\n2. 构造方法初始化公有属性 owner 和私有余额 __balance；\n3. 定义私有校验方法 __can_pay(money) 判断 0 < money <= self.__balance；\n4. 定义公开方法 pay(money) 执行扣款并打印提示，以及 get_balance() 返回当前余额；\n5. 在类外部创建实例 c1，消费 35 元后打印持卡人和余额。",
-    "code": "# 请先在下方草稿框默写完整 Python 类代码，再核对标准模板",
-    "answerText": "见下方模板 B 标准手写代码",
-    "rubric": [
-      {
-        "text": "类属性 card_type 与构造方法 __init__(self, owner, balance) 正确。",
-        "score": "要点 1"
-      },
-      {
-        "text": "私有属性 self.__balance 与私有方法 def __can_pay(self, money) 双下划线正确。",
-        "score": "要点 2"
-      },
-      {
-        "text": "pay() 内部通过 self.__can_pay(money) 校验后扣减余额，get_balance() 返回 self.__balance。",
-        "score": "要点 3"
-      },
-      {
-        "text": "类外部实例化 c1 = CampusCard(\"李四\", 100) 并调用 c1.pay(35) 与 c1.get_balance()。",
-        "score": "要点 4"
-      }
-    ],
-    "explanation": "class CampusCard:\n    card_type = \"学生卡\"\n\n    def __init__(self, owner, balance):\n        self.owner = owner\n        self.__balance = balance\n\n    def __can_pay(self, money):\n        return 0 < money <= self.__balance\n\n    def pay(self, money):\n        if self.__can_pay(money):\n            self.__balance -= money\n            print(f\"消费成功，余额：{self.__balance}\")\n        else:\n            print(\"余额不足或金额错误\")\n\n    def get_balance(self):\n        return self.__balance\n\nc1 = CampusCard(\"李四\", 100)\nc1.pay(35)\nprint(c1.owner, \"当前余额:\", c1.get_balance())"
+    "explanation": "class Student:\n    def __init__(self, name, gender, score):\n        self.name = name\n        self.gender = gender\n        self.__score = score"
   }
 ]
