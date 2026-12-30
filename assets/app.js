@@ -7,17 +7,42 @@
   const RELEASE_KEY = 'final_exam_quiz_seen_version_v1';
   const WRONG_CLEAR_STREAK = 2; // 错题需连续答对 2 次自动移出
 
-  // 每次发新版若需弹窗提醒，升级 version 即可；静默修复则保持 version 不变
-  const APP_RELEASE = {
-    version: 'v1.5',
-    date: '2026-12-30',
-    items: [
-      {
-        title: 'Python 简答原题更新',
-        desc: '项目五 OOP 手写简答已替换为最新课堂原题（Student 类构造方法初始化姓名、性别及私有属性分数），并同步更新 Python 速查模板。',
-      },
-    ],
-  };
+  // 每次发新版若需弹窗提醒，在数组最前面追加一个新版本对象；静默修复则不改最新版本号
+  const APP_RELEASES = [
+    {
+      version: 'v1.5',
+      date: '2026-12-30',
+      items: [
+        {
+          title: 'Python 简答原题更新',
+          desc: '项目五 OOP 手写简答已替换为最新课堂原题（Student 类构造方法初始化姓名、性别及私有属性分数），并同步更新 Python 速查模板。',
+        },
+      ],
+    },
+    {
+      version: 'v1.4',
+      date: '2026-12-29',
+      items: [
+        {
+          title: '服务器题库更新',
+          desc: '按老师最新划定范围，项目七已替换为《DNS 域名专题》2 道押题大题，并同步更新速查表。',
+        },
+        {
+          title: '错题本优化',
+          desc: '错题本卡片右上角新增「移出错题本」按钮（带二次确认）。',
+        },
+        {
+          title: '状态重置',
+          desc: '全部题目页的题号导航栏新增「重置状态」，可一键清空当前列表正误颜色重刷（保留错题本与个人备忘）。',
+        },
+        {
+          title: '界面精简',
+          desc: '压缩电脑端左侧栏并优化手机单行顶栏与双页签目录，题号导航更易直达。',
+        },
+      ],
+    },
+  ];
+  const APP_RELEASE = APP_RELEASES[0];
 
   const DATA = window.EXAM_DATA;
   if (!DATA || !Array.isArray(DATA.questions)) {
@@ -163,6 +188,9 @@
     releaseVersionTag: document.getElementById('releaseVersionTag'),
     releaseDateText: document.getElementById('releaseDateText'),
     releaseList: document.getElementById('releaseList'),
+    releaseHistoryWrap: document.getElementById('releaseHistoryWrap'),
+    toggleHistoryReleaseBtn: document.getElementById('toggleHistoryReleaseBtn'),
+    releaseHistoryList: document.getElementById('releaseHistoryList'),
     releaseCloseBtn: document.getElementById('releaseCloseBtn'),
     releaseAckBtn: document.getElementById('releaseAckBtn'),
     openReleaseBtn: document.getElementById('openReleaseBtn'),
@@ -733,14 +761,51 @@
   // =========================================================
   // 版本更新公告弹窗（仅在新版本首次打开时自动弹一次）
   // =========================================================
+  let releaseHistoryExpanded = false;
+
+  function renderReleaseHistory() {
+    const older = APP_RELEASES.slice(1);
+    if (!els.releaseHistoryWrap || !older.length) {
+      if (els.releaseHistoryWrap) els.releaseHistoryWrap.classList.add('hidden');
+      return;
+    }
+    els.releaseHistoryWrap.classList.remove('hidden');
+    els.toggleHistoryReleaseBtn.textContent = releaseHistoryExpanded
+      ? '收起历史更新'
+      : `查看历史更新（${older.length} 个旧版本）`;
+    els.releaseHistoryList.classList.toggle('hidden', !releaseHistoryExpanded);
+    if (releaseHistoryExpanded) {
+      els.releaseHistoryList.innerHTML = older.map((rel) => `
+        <div>
+          <div class="release-hist-group-head">
+            <span class="tag tag-plain">${escapeHtml(rel.version)}</span>
+            <span class="mono muted" style="font-size:12px;">${escapeHtml(rel.date)}</span>
+          </div>
+          <ul class="release-hist-items">
+            ${rel.items.map((it) => `<li><strong>${escapeHtml(it.title)}</strong>：${escapeHtml(it.desc)}</li>`).join('')}
+          </ul>
+        </div>
+      `).join('');
+    }
+  }
+
   function openReleaseModal() {
     if (!els.releaseModal) return;
+    releaseHistoryExpanded = false;
     els.releaseVersionTag.textContent = APP_RELEASE.version;
     els.releaseDateText.textContent = APP_RELEASE.date;
     els.releaseList.innerHTML = APP_RELEASE.items.map((it) =>
       `<li><span class="release-item-title">${escapeHtml(it.title)}</span>${escapeHtml(it.desc)}</li>`
     ).join('');
+    renderReleaseHistory();
     els.releaseModal.classList.remove('hidden');
+  }
+
+  if (els.toggleHistoryReleaseBtn) {
+    els.toggleHistoryReleaseBtn.addEventListener('click', () => {
+      releaseHistoryExpanded = !releaseHistoryExpanded;
+      renderReleaseHistory();
+    });
   }
 
   function closeReleaseModal() {
